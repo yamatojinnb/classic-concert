@@ -1,27 +1,5 @@
 [
   {
-    "title": "nanahaピアノリサイタル2026",
-    "url": "https://www.concertsquare.jp/blog/2026/202612044669756.html",
-    "date": "2026年12月09日",
-    "day_week": "水",
-    "start_time": "19:00",
-    "venue": "東京都|MUSICASA ムジカーザ",
-    "official": true,
-    "sub_title": "四季ツアー冬公演",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/711",
-    "public_url": "https://livepocket.jp/e/w6dzu",
-    "performers": [],
-    "prices": [
-      {
-        "name": "一般",
-        "price": "4000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
     "title": "邦楽四重奏団concert vol.15",
     "url": "https://www.concertsquare.jp/blog/2026/202610146833920.html",
     "date": "2026年12月11日",
@@ -66,449 +44,6 @@
     "program_hint": null
   },
   {
-    "title": "冬のひだまり 音楽日和",
-    "url": "https://www.concertsquare.jp/blog/2026/20261206187574.html",
-    "date": "2026年12月07日",
-    "day_week": "月",
-    "start_time": "11:30",
-    "venue": "東京都|ハウスコンサートホールM's（デンマークカフェ ヴェルベコメ）",
-    "official": true,
-    "sub_title": "7カ国語で紡ぐ、贅沢な音楽のひととき",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/6462",
-    "public_url": "https://sachikasinger.wixsite.com/mysite",
-    "performers": [],
-    "prices": [
-      {
-        "name": "1部【一般】",
-        "price": "3000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "東京フィルハーモニー交響楽団 第43回 平日の午後のコンサート",
-    "url": "https://www.concertsquare.jp/blog/2026/202605272070663.html",
-    "date": "2026年12月07日",
-    "day_week": "月",
-    "start_time": "14:00",
-    "venue": "東京都|東京オペラシティ コンサートホール：タケミツ メモリアル",
-    "official": false,
-    "sub_title": "〈ジャズに魅せられて〉",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/862",
-    "public_url": "https://www.tpo.or.jp/concert/20261207-01.php",
-    "performers": [],
-    "prices": [
-      {
-        "name": "S席（1回券）",
-        "price": "5700円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "クリスマス/アヴェ・マリア～エリザベート弦楽アンサンブル",
-    "url": "https://www.concertsquare.jp/blog/2026/202607278601043.html",
-    "date": "2026年12月07日",
-    "day_week": "月",
-    "start_time": "14:00",
-    "venue": "和歌山県|和歌山県民文化会館",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "和歌山県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/2883",
-    "public_url": "https://www.koransha.com/orch_chamber/avemaria/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席指定（光藍社会員先行割引）",
-        "price": "4500円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "ピョートル・アレクセーヴィチ ピアノ・リサイタル",
-    "url": "https://www.concertsquare.jp/blog/2026/202610199608392.html",
-    "date": "2026年12月07日",
-    "day_week": "月",
-    "start_time": "14:00",
-    "venue": "東京都|武蔵野市民文化会館(小)",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/913",
-    "public_url": "https://www.musashino.or.jp/bunka/1002092/1009981.html",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席指定（一般）",
-        "price": "2800円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "日本歌曲の夕べ～紡がれる日本の歌～",
-    "url": "https://www.concertsquare.jp/blog/2026/202610268416593.html",
-    "date": "2026年12月07日",
-    "day_week": "月",
-    "start_time": "18:00",
-    "venue": "沖縄県|パレット市民劇場",
-    "official": false,
-    "sub_title": "〈日本歌曲振興波の会 創立60周年記念沖縄公演〉",
-    "prefecture": "沖縄県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/404",
-    "public_url": "https://nihonkakyokunaminokai.com/performances/261207-2/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席自由",
-        "price": "3000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "日本テレマン協会 第558回マンスリーコンサート",
-    "url": "https://www.concertsquare.jp/blog/2026/202611046569642.html",
-    "date": "2026年12月07日",
-    "day_week": "月",
-    "start_time": "18:00",
-    "venue": "大阪府|大阪倶楽部4Fホール",
-    "official": false,
-    "sub_title": "〈高田泰治(チェンバロ) リサイタル J.S.バッハ ゴルトベルク変奏曲〉",
-    "prefecture": "大阪府",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/447",
-    "public_url": "https://sites.google.com/view/telemann-concerts/261207",
-    "performers": [],
-    "prices": [
-      {
-        "name": "自由席（一般前売）",
-        "price": "3000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "チャイコフスキーバレエ劇場 くるみ割り人形",
-    "url": "https://www.concertsquare.jp/blog/2026/202606109632379.html",
-    "date": "2026年12月07日",
-    "day_week": "月",
-    "start_time": "18:30",
-    "venue": "愛媛県|松山市民会館 大ホール",
-    "official": false,
-    "sub_title": "ロシア・バレエの伝統を受け継ぐ古典作品",
-    "prefecture": "愛媛県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/2993",
-    "public_url": "https://www.ebc.co.jp/event/data/?sn=5746",
-    "performers": [],
-    "prices": [
-      {
-        "name": "S席",
-        "price": "11000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "ライアン・ワン＆中島結里愛 ピアノジョイントコンサート",
-    "url": "https://www.concertsquare.jp/blog/2026/202611011393082.html",
-    "date": "2026年12月07日",
-    "day_week": "月",
-    "start_time": "18:30",
-    "venue": "静岡県|かじまちヤマハホール",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "静岡県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/2296",
-    "public_url": "https://retailing.jp.yamaha.com/library/shop/event/leafret/id-8942.pdf",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席自由",
-        "price": "3000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "音楽詩「火垂るの墓」シンフォニー朗読劇",
-    "url": "https://www.concertsquare.jp/blog/2026/202611091815686.html",
-    "date": "2026年12月07日",
-    "day_week": "月",
-    "start_time": "18:30",
-    "venue": "東京都|新宿文化センター 大ホール",
-    "official": false,
-    "sub_title": "-中山優馬&直田姫奈 ルネサンスクラシックスオーケストラ-",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/803",
-    "public_url": "https://classics-festival.com/rc/performance/hotarunohaka-2026/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席指定",
-        "price": "8800円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "ALEXANDRE DESPLAT",
-    "url": "https://www.concertsquare.jp/blog/2026/202603315123702.html",
-    "date": "2026年12月07日",
-    "day_week": "月",
-    "start_time": "19:00",
-    "venue": "東京都|サントリーホール 大ホール",
-    "official": true,
-    "sub_title": "",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/676",
-    "public_url": "https://aegx.jp/schedule/12/2026/2324/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "VIP パッケージ",
-        "price": "40000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "宇野健太 無伴奏チェロリサイタル Vol.3",
-    "url": "https://www.concertsquare.jp/blog/2026/202609304564522.html",
-    "date": "2026年12月07日",
-    "day_week": "月",
-    "start_time": "19:00",
-    "venue": "福岡県|マジョルカホール（和光音楽アカデミー）",
-    "official": true,
-    "sub_title": "ブリテン没後50年記念",
-    "prefecture": "福岡県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/3026",
-    "public_url": "https://teket.jp/5771/78768",
-    "performers": [],
-    "prices": [],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "TOMONORI＋α Vol.15 〜佐藤友紀が教え子たちと音を紡ぐ〜",
-    "url": "https://www.concertsquare.jp/blog/2026/202610017225181.html",
-    "date": "2026年12月07日",
-    "day_week": "月",
-    "start_time": "19:00",
-    "venue": "神奈川県|ミューザ川崎シンフォニーホール　市民交流室",
-    "official": true,
-    "sub_title": "音符の向こうに、歌がある",
-    "prefecture": "神奈川県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/230",
-    "public_url": "https://blowmusic.art/concert/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "自由席一般",
-        "price": "3500円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "永峰高志 デュオコンサート with 久元祐子",
-    "url": "https://www.concertsquare.jp/blog/2026/202610229523684.html",
-    "date": "2026年12月07日",
-    "day_week": "月",
-    "start_time": "19:00",
-    "venue": "東京都|東京オペラシティ リサイタルホール",
-    "official": false,
-    "sub_title": "デビュー50周年記念＆CD発売記念",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/968",
-    "public_url": "https://proarte.jp/products/20261207tn?srsltid=AYCX9vKdtN7EqkYunodaBoU2hgjtzhCAd_owDRWOB8WRKL3RsVFuibvq",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席自由（一般）",
-        "price": "5500円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "[名古屋]工藤重典＆アンドラシュ・アドリアン｜フルート・デュオ・リサイタル",
-    "url": "https://www.concertsquare.jp/blog/2026/202612027708055.html",
-    "date": "2026年12月07日",
-    "day_week": "月",
-    "start_time": "19:00",
-    "venue": "愛知県|ドルチェ・アートホールNagoya",
-    "official": false,
-    "sub_title": "[名古屋]工藤重典＆アンドラシュ・アドリアン｜フルート・デュオ・リサイタル",
-    "prefecture": "愛知県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/2352",
-    "public_url": "https://www.dolce.co.jp/concert/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "一般",
-        "price": "6000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "入江一雄 ピアノ・リサイタル",
-    "url": "https://www.concertsquare.jp/blog/2026/202606107501517.html",
-    "date": "2026年12月07日",
-    "day_week": "月",
-    "start_time": "19:00",
-    "venue": "東京都|王子ホール",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/735",
-    "public_url": "https://ojihall.jp/form/ticket.html",
-    "performers": [],
-    "prices": [
-      {
-        "name": "一般",
-        "price": "4000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "水野斗希ソロリサイタル",
-    "url": "https://teket.jp/3768/77674",
-    "date": "2026年12月07日",
-    "day_week": "月",
-    "start_time": "19:00",
-    "venue": "愛知県|phil-（フィル）"
-  },
-  {
-    "title": "葵トリオ",
-    "url": "https://www.concertsquare.jp/blog/2026/20260907130530.html",
-    "date": "2026年12月07日",
-    "day_week": "月",
-    "start_time": "19:00",
-    "venue": "東京都|浜離宮朝日ホール",
-    "official": false,
-    "sub_title": "(ピアノ三重奏)",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/905",
-    "public_url": "https://www.asahi-hall.jp/hamarikyu/event/sp/2026/12/event3500.html",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席指定（一般）",
-        "price": "6000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "東京シンフォニエッタ",
-    "url": "https://www.concertsquare.jp/blog/2026/202609071560135.html",
-    "date": "2026年12月07日",
-    "day_week": "月",
-    "start_time": "19:00",
-    "venue": "東京都|サントリーホール ブルーローズ(小ホール)",
-    "official": false,
-    "sub_title": "第60回定期演奏会",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/675",
-    "public_url": "https://www.suntory.co.jp/suntoryhall/schedule/detail/20261207_S_3.html",
-    "performers": [],
-    "prices": [
-      {
-        "name": "自由",
-        "price": "4000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "クンウー・パイク ピアノ・リサイタル",
-    "url": "https://www.concertsquare.jp/blog/2026/202611011939289.html",
-    "date": "2026年12月07日",
-    "day_week": "月",
-    "start_time": "19:00",
-    "venue": "東京都|武蔵野市民文化会館(小)",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/913",
-    "public_url": "https://www.musashino.or.jp/bunka/1002092/1010083.html",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席指定（一般）",
-        "price": "5000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "ensemble amoibe vol.67 シェーンベルクシリーズ 第6回",
-    "url": "https://www.concertsquare.jp/blog/2026/202611085999337.html",
-    "date": "2026年12月07日",
-    "day_week": "月",
-    "start_time": "19:00",
-    "venue": "東京都|ルーテル市ヶ谷ホール",
-    "official": false,
-    "sub_title": "〈新ウィーン楽派の最期〉",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/726",
-    "public_url": "https://ensembleamoibe.com/concerts-u/vol-67%e3%80%80%e3%80%88%e3%82%b7%e3%82%a7%e3%83%bc%e3%83%b3%e3%83%99%e3%83%ab%e3%82%af%e3%83%bb%e3%82%b7%e3%83%aa%e3%83%bc%e3%82%ba-vol-6%e3%80%89-%e6%96%b0%e3%82%a6%e3%82%a3%e3%83%bc%e3%83%b3/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "自由席（一般）",
-        "price": "5000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "尾崎未空 ピアノ・リサイタル",
-    "url": "https://www.concertsquare.jp/blog/2026/202611087839645.html",
-    "date": "2026年12月07日",
-    "day_week": "月",
-    "start_time": "19:00",
-    "venue": "東京都|渋谷美竹サロン",
-    "official": false,
-    "sub_title": "〈シューマン ピアノ・ソナタ全曲演奏〉",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/3684",
-    "public_url": "https://mitakesayaka.com/event/22963/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "一般・全席自由席",
-        "price": "5500円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
     "title": "MUZAランチタイムコンサート12月～クラシックって、超面白い！ in 川崎",
     "url": "https://www.concertsquare.jp/blog/2026/202605292618259.html",
     "date": "2026年12月08日",
@@ -527,8 +62,8 @@
         "price": "500円"
       }
     ],
-    "description": null,
-    "program_hint": null
+    "description": "ミューザ川崎シンフォニーホールが平日にお届けする、40分間の贅沢なひととき。クラシック音楽の枠にとどまらず、多彩なジャンルの本格的な演奏を身近に楽しめることで人気のシリーズです。ワンコインという気軽な価格設定ながら、ホールが誇る卓越した音響空間で、プロフェッショナルによる濃密なパフォーマンスを存分にご堪能いただけます。日常の合間に、心洗われる感動のひとときを過ごしてみませんか。音楽の魅力が詰まったプログラムで、皆様を温かくお迎えします。ランチタイムにふさわしい心地よい音色に包まれる、充実した音楽の時間をお過ごしください。",
+    "program_hint": "プログラムで、皆様を温かくお迎えします。ランチタイムにふさわしい心地よい音色に包まれる、充実した音楽の時間をお過ごしください。"
   },
   {
     "title": "佐藤亜紀子 リュートリサイタル ダウランドが見た夢",
@@ -542,14 +77,19 @@
     "prefecture": "東京都",
     "hall_url": "https://www.concertsquare.jp/hall/detail/1851",
     "public_url": "https://kitabunka.or.jp/himf/25968/",
-    "performers": [],
+    "performers": [
+      {
+        "role": "リュート",
+        "name": "佐藤亜紀子"
+      }
+    ],
     "prices": [
       {
         "name": "全席自由（一般）",
         "price": "4000円"
       }
     ],
-    "description": null,
+    "description": "今年は、イギリスを代表するリュート奏者であり作曲家でもあるジョン・ダウランドの没後400年という記念すべき年です。本コンサートでは、古楽界で活躍するリュート奏者・佐藤亜紀子を迎え、ダウランドが遺した繊細かつ情熱的なリュート音楽の数々をじっくりとお聴きいただきます。「ファンシー」や各種ガリヤード、そして優雅で物悲しい「別れ」など、当時の空気感を色濃く残す名曲の数々を、歴史ある旧古河庭園・洋館という特別な空間で堪能できる貴重な機会です。リュートの柔らかな音色と共に、ダウランドが見た夢の世界へと深く誘われるような優美なひとときをお届けいたします。秋の庭園に囲まれた趣のある会場で、時を超えて愛される調べを存分にお楽しみください。",
     "program_hint": null
   },
   {
@@ -564,10 +104,31 @@
     "prefecture": "広島県",
     "hall_url": "https://www.concertsquare.jp/hall/detail/2955",
     "public_url": "https://music.lflc.jp/events/0dzhb268ghw0/",
-    "performers": [],
+    "performers": [
+      {
+        "role": "ソプラノ",
+        "name": "藤田真帆"
+      },
+      {
+        "role": "バリトン",
+        "name": "西島厚"
+      },
+      {
+        "role": "ピアノ",
+        "name": "鹿取裕美子"
+      },
+      {
+        "role": "テューバ",
+        "name": "小畑清佳"
+      },
+      {
+        "role": "テューバ",
+        "name": "小林悠真"
+      }
+    ],
     "prices": [],
-    "description": null,
-    "program_hint": null
+    "description": "今年5月に開催され好評を得た「広島⇆北海道 コラボコンサート」が、クリスマスシーズンに再び開催されます。今回は「クリスマスの贈り物 “平和の祈り”」をテーマに、ソプラノ、バリトン、ピアノ、そして2本のテューバによる多彩な音楽をお届けします。プッチーニのオペラ《ジャンニ・スキッキ》より「私の愛しいお父さん」をはじめ、美しい歌声を味わえる声楽作品や、テューバの柔らかく深みのある響きを楽しめる作品、ピアノとのアンサンブルを予定。クリスマスシーズンならではの楽曲も交え、華やかさと温かさを感じられるプログラムです。さまざまな編成と音色に親しみながら、音楽を聴く楽しさをゆったりと味わえます。",
+    "program_hint": "プログラムです。さまざまな編成と音色に親しみながら、音楽を聴く楽しさをゆったりと味わえます。"
   },
   {
     "title": "クリスマス/アヴェ･マリア ～エリザベート弦楽アンサンブル～",
@@ -581,14 +142,27 @@
     "prefecture": "大阪府",
     "hall_url": "https://www.concertsquare.jp/hall/detail/2608",
     "public_url": "https://www.koransha.com/orch_chamber/avemaria/",
-    "performers": [],
+    "performers": [
+      {
+        "role": "ソプラノ",
+        "name": "アンナ・ヴォレント"
+      },
+      {
+        "role": "ソプラノ",
+        "name": "ハンナ・タカーチ"
+      },
+      {
+        "role": "管弦楽",
+        "name": "エリザベート弦楽アンサンブル"
+      }
+    ],
     "prices": [
       {
         "name": "全席指定（光藍社会員先行割引価格）",
         "price": "4500円"
       }
     ],
-    "description": null,
+    "description": "特別なクリスマスに贈る“3大アヴェ・マリア”をはじめ、心あたたまる冬の名曲集をお届けします。清らかなソプラノの歌声と豊かな弦楽器のハーモニーが織りなす厳かな室内楽は、穏やかに心を満たしてくれます。ハンガリーから来日するエリザベート弦楽アンサンブルによる、バロックからロマン派までの名曲の数々をご堪能ください。優しさに包まれるような至福のひと時をお楽しみいただけます。",
     "program_hint": null
   },
   {
@@ -603,14 +177,27 @@
     "prefecture": "大阪府",
     "hall_url": "https://www.concertsquare.jp/hall/detail/2610",
     "public_url": "https://www.koransha.com/orch_chamber/avemaria/",
-    "performers": [],
+    "performers": [
+      {
+        "role": "ソプラノ",
+        "name": "アンナ・ヴォレント"
+      },
+      {
+        "role": "ソプラノ",
+        "name": "ハンナ・タカーチ"
+      },
+      {
+        "role": "弦楽合奏",
+        "name": "エリザベート弦楽アンサンブル"
+      }
+    ],
     "prices": [
       {
         "name": "全席指定（光藍社会員先行割引価格）",
         "price": "4500円"
       }
     ],
-    "description": null,
+    "description": "特別なクリスマスに贈る至極の“3大アヴェ・マリア”をお届けします。清らかなソプラノ、幻想的なハープ、そして豊かな弦楽器のハーモニーが、冬の清廉な空気に響き渡り、聴く人の心を穏やかに満たしていきます。ハンガリーから来日するエリザベート弦楽アンサンブルと実力派ソプラノ歌手たちが、バロック時代の名曲からロマン派まで、心あたたまる冬の名曲の数々を質の高い演奏でお贈りします。優しさに包まれるような感動的なひと時を、ぜひフェニーチェ堺の大ホールにてご堪能ください。",
     "program_hint": null
   },
   {
@@ -625,14 +212,71 @@
     "prefecture": "東京都",
     "hall_url": "https://www.concertsquare.jp/hall/detail/1829",
     "public_url": "https://eplus.jp/sf/detail/0129530199",
-    "performers": [],
+    "performers": [
+      {
+        "role": "指揮者",
+        "name": "阪哲朗"
+      },
+      {
+        "role": "アルマヴィーヴァ伯爵",
+        "name": "須藤慎吾"
+      },
+      {
+        "role": "伯爵夫人",
+        "name": "吉田珠代"
+      },
+      {
+        "role": "フィガロ",
+        "name": "木村善明"
+      },
+      {
+        "role": "スザンナ",
+        "name": "九嶋香奈枝"
+      },
+      {
+        "role": "ケルビーノ",
+        "name": "山下裕賀"
+      },
+      {
+        "role": "マルチェッリーナ",
+        "name": "中島郁子"
+      },
+      {
+        "role": "バルトロ",
+        "name": "妻屋秀和"
+      },
+      {
+        "role": "バジリオ",
+        "name": "青地英幸"
+      },
+      {
+        "role": "ドン･クルツィオ",
+        "name": "水野優"
+      },
+      {
+        "role": "アントーニオ",
+        "name": "晴雅彦"
+      },
+      {
+        "role": "バルバリーナ",
+        "name": "七澤結"
+      },
+      {
+        "role": "合唱",
+        "name": "新国立劇場合唱団"
+      },
+      {
+        "role": "管弦楽",
+        "name": "東京フィルハーモニー交響楽団"
+      }
+    ],
     "prices": [
       {
         "name": "S席",
         "price": "28600円"
       }
     ],
-    "description": null,
+    "description": "新国立劇場オペラ『フィガロの結婚』を、阪哲朗の指揮で上演します。須藤慎吾、吉田珠代、木村善明、九嶋香奈枝、山下裕賀ら実力派キャストが主要役を務め、新国立劇場合唱団と東京フィルハーモニー交響楽団が舞台を支えます。演出はアンドレアス･ホモキ、美術はフランク･フィリップ･シュレスマン、衣裳はメヒトヒルト･ザイペル、照明はフランク･エヴァンが担当。歌手たちの表情豊かなアンサンブルと、管弦楽の緻密な響きが一体となるオペラの魅力を、新国立劇場オペラパレスでお楽しみください。",
     "program_hint": null
   },
   {
@@ -647,14 +291,19 @@
     "prefecture": "神奈川県",
     "hall_url": "https://www.concertsquare.jp/hall/detail/6502",
     "public_url": "https://kamakura-geijutsusai.com/2026/23.html",
-    "performers": [],
+    "performers": [
+      {
+        "role": "ヴァイオリン",
+        "name": "松田 理奈"
+      }
+    ],
     "prices": [
       {
         "name": "全席自由席",
         "price": "3000円"
       }
     ],
-    "description": null,
+    "description": "鎌倉能舞台の趣ある和の空間で、17世紀ドイツ音楽の巨匠J.S.バッハを中心とした無伴奏ヴァイオリンの響きを味わうコンサートです。ヴァイオリニスト松田理奈が、無伴奏ヴァイオリンのためのソナタとパルティータ第2番より「シャコンヌ」や「G線上のアリア」などを演奏します。日本の伝統芸能の普及・振興を目的に創設された鎌倉能舞台の趣ある空間で、バッハの音楽とヴァイオリンの美しい響きをお楽しみください。",
     "program_hint": null
   },
   {
@@ -669,14 +318,31 @@
     "prefecture": "東京都",
     "hall_url": "https://www.concertsquare.jp/hall/detail/4001",
     "public_url": "https://artedellarco.com/blogs/blog_entries/view/45/2f3d023091110dea3de059290df0b4b8?frame_id=74",
-    "performers": [],
+    "performers": [
+      {
+        "role": "ソプラノ",
+        "name": "鈴木 美登里"
+      },
+      {
+        "role": "スパニッシュ・バロックハープ",
+        "name": "伊藤 美恵"
+      },
+      {
+        "role": "ヴィオラ・ダ・ガンバ",
+        "name": "武澤 秀平"
+      },
+      {
+        "role": "パーカッション",
+        "name": "蔡 怜雄"
+      }
+    ],
     "prices": [
       {
         "name": "一般（前売）",
         "price": "4500円"
       }
     ],
-    "description": null,
+    "description": "鈴木美登里のソプラノに、スパニッシュ・バロックハープ、ヴィオラ・ダ・ガンバ、パーカッションが加わり、スペインの古き響きを奏でます。『モンセラートの朱い本』からの聖母を讃える歌や、『ウプサラの歌曲集』の「幼子我らに生まれ」、ディエゴ・オルティス、フランシスコ・グレーロ、ルーカス・ルイス・デ・リバヤス、セバスティアン・ドゥロンの作品などを取り上げます。中世からバロック期にかけての多彩な作品を、個性豊かな編成でお楽しみください。",
     "program_hint": null
   },
   {
@@ -1589,6 +1255,28 @@
     "program_hint": null
   },
   {
+    "title": "nanahaピアノリサイタル2026",
+    "url": "https://www.concertsquare.jp/blog/2026/202612044669756.html",
+    "date": "2026年12月09日",
+    "day_week": "水",
+    "start_time": "19:00",
+    "venue": "東京都|MUSICASA ムジカーザ",
+    "official": true,
+    "sub_title": "四季ツアー冬公演",
+    "prefecture": "東京都",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/711",
+    "public_url": "https://livepocket.jp/e/w6dzu",
+    "performers": [],
+    "prices": [
+      {
+        "name": "一般",
+        "price": "4000円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
     "title": "フォーレ四重奏団 第2夜",
     "url": "https://www.concertsquare.jp/blog/2026/202607076889352.html",
     "date": "2026年12月09日",
@@ -2207,6 +1895,28 @@
     "public_url": "https://teket.jp/17336/81373",
     "performers": [],
     "prices": [],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "4TRP. Legends",
+    "url": "https://www.concertsquare.jp/blog/2026/202612056571336.html",
+    "date": "2026年12月10日",
+    "day_week": "木",
+    "start_time": "19:00",
+    "venue": "東京都|TOKYO FM HALL",
+    "official": false,
+    "sub_title": "LIVE IN JAPAN 2026 “Wave Chasers”",
+    "prefecture": "東京都",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/643",
+    "public_url": "https://www.kajimotomusic.com/concerts/2026-4trp-legends/",
+    "performers": [],
+    "prices": [
+      {
+        "name": "指定席",
+        "price": "8000円"
+      }
+    ],
     "description": null,
     "program_hint": null
   },
@@ -4169,6 +3879,23 @@
     "program_hint": null
   },
   {
+    "title": "０才からの音楽会",
+    "url": "https://www.concertsquare.jp/blog/2026/202612073338653.html",
+    "date": "2026年12月12日",
+    "day_week": "土",
+    "start_time": "14:00",
+    "venue": "東京都|芸術家の家スタジオ",
+    "official": true,
+    "sub_title": "親子で楽しめるクリスマスコンサート♪",
+    "prefecture": "東京都",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/1595",
+    "public_url": "https://www.instagram.com/p/De_mt4lSNS4/?bqrl=MWM5Y3ByaWZyZ3l1cw==",
+    "performers": [],
+    "prices": [],
+    "description": null,
+    "program_hint": null
+  },
+  {
     "title": "Art of 2026 松野 迅ヴァイオリンリサイタル",
     "url": "https://www.concertsquare.jp/blog/2026/20260522671874.html",
     "date": "2026年12月12日",
@@ -6055,6 +5782,23 @@
         "price": "4000円"
       }
     ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "追手門学院大学応援団吹奏楽団 第49回定期演奏会",
+    "url": "https://www.concertsquare.jp/blog/2026/202612072665031.html",
+    "date": "2026年12月12日",
+    "day_week": "土",
+    "start_time": "18:00",
+    "venue": "大阪府|茨木市文化・子育て複合施設 おにクル ゴウダホール（大ホール）",
+    "official": true,
+    "sub_title": "",
+    "prefecture": "大阪府",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/3922",
+    "public_url": null,
+    "performers": [],
+    "prices": [],
     "description": null,
     "program_hint": null
   },
@@ -8089,6 +7833,336 @@
         "price": "4000円"
       }
     ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "群馬大学フィルハーモニックオーケストラ部 第46回 定期演奏会",
+    "url": "https://teket.jp/15424/76937",
+    "date": "2026年12月13日",
+    "day_week": "日",
+    "start_time": "14:00",
+    "venue": "群馬県|笠懸野文化ホール（パル）"
+  },
+  {
+    "title": "クリスマスファミリーコンサート 2026 with 日本フィル",
+    "url": "https://www.concertsquare.jp/blog/2026/202609144895014.html",
+    "date": "2026年12月13日",
+    "day_week": "日",
+    "start_time": "14:00",
+    "venue": "東京都|セシオン杉並",
+    "official": false,
+    "sub_title": "〈セシオン杉並 Meet The Artists vol.10〉",
+    "prefecture": "東京都",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/687",
+    "public_url": "https://www.bunkamura.co.jp/kanri/lineup/20261213.html",
+    "performers": [],
+    "prices": [
+      {
+        "name": "全席指定",
+        "price": "2000円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "新国立劇場オペラストゥディオ(オペラ研修所) 「冬のリサイタル 2026」",
+    "url": "https://www.concertsquare.jp/blog/2026/202609212023740.html",
+    "date": "2026年12月13日",
+    "day_week": "日",
+    "start_time": "14:00",
+    "venue": "東京都|新国立劇場中劇場",
+    "official": false,
+    "sub_title": "",
+    "prefecture": "東京都",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/1830",
+    "public_url": "https://www.nntt.jac.go.jp/opera/_2026_1/index.html",
+    "performers": [],
+    "prices": [
+      {
+        "name": "S席",
+        "price": "4400円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "湘南コーロ・ステラ～女声合唱とピアノで楽しむ四季の調べ～",
+    "url": "https://teket.jp/19942/78706",
+    "date": "2026年12月13日",
+    "day_week": "日",
+    "start_time": "14:00",
+    "venue": "神奈川県|覚園寺（客殿・三蔵）"
+  },
+  {
+    "title": "0さいからの！オルガンクリスマスコンサート オルガンとめくるえほん「くるみ割り人形」",
+    "url": "https://www.concertsquare.jp/blog/2026/202609302833663.html",
+    "date": "2026年12月13日",
+    "day_week": "日",
+    "start_time": "14:00",
+    "venue": "兵庫県|パルナソスホール(姫路市立姫路高等学校音楽ホール)",
+    "official": false,
+    "sub_title": "",
+    "prefecture": "兵庫県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/122",
+    "public_url": "https://parnassushall.himeji-culture.jp/hall_event/6605",
+    "performers": [],
+    "prices": [
+      {
+        "name": "全席指定（一般）",
+        "price": "1000円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "第13回 城陽第九フェスティバル",
+    "url": "https://www.concertsquare.jp/blog/2026/20261007135293.html",
+    "date": "2026年12月13日",
+    "day_week": "日",
+    "start_time": "14:00",
+    "venue": "京都府|文化パルク城陽プラムホール",
+    "official": false,
+    "sub_title": "〈関西フィルハーモニー管弦楽団  つないdeつむぐ 未来へ！〉",
+    "prefecture": "京都府",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/959",
+    "public_url": "http://www.bunkaparcjoyo.net/event_04.html",
+    "performers": [],
+    "prices": [
+      {
+        "name": "全席指定（一般）",
+        "price": "3500円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "第62回奈良女子大学音楽部 定期演奏会",
+    "url": "https://teket.jp/19985/79629",
+    "date": "2026年12月13日",
+    "day_week": "日",
+    "start_time": "14:00",
+    "venue": "奈良県|なら100年会館 中ホール"
+  },
+  {
+    "title": "東京農業大学農友会混声合唱部HallenChor 第54回定期演奏会",
+    "url": "https://teket.jp/7799/80210",
+    "date": "2026年12月13日",
+    "day_week": "日",
+    "start_time": "14:00",
+    "venue": "東京都|稲城市立iプラザ ホール"
+  },
+  {
+    "title": "音楽、広がる ～オーケストラと合唱～",
+    "url": "https://www.concertsquare.jp/blog/2026/202610157518473.html",
+    "date": "2026年12月13日",
+    "day_week": "日",
+    "start_time": "14:00",
+    "venue": "岩手県|一関文化センター 大ホール",
+    "official": false,
+    "sub_title": "",
+    "prefecture": "岩手県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/4123",
+    "public_url": "https://www.sendaiphil.jp/pages/779/",
+    "performers": [],
+    "prices": [
+      {
+        "name": "全席自由（大人）",
+        "price": "2000円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "荒川第九演奏会",
+    "url": "https://www.concertsquare.jp/blog/2026/202610191538551.html",
+    "date": "2026年12月13日",
+    "day_week": "日",
+    "start_time": "14:00",
+    "venue": "東京都|サンパール荒川",
+    "official": false,
+    "sub_title": "",
+    "prefecture": "東京都",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/677",
+    "public_url": "https://www.sunpearl-arakawa.com/event/32969/",
+    "performers": [],
+    "prices": [
+      {
+        "name": "全席指定（一般）",
+        "price": "1000円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "ブランデンブルク協奏曲 全曲演奏会",
+    "url": "https://www.concertsquare.jp/blog/2026/202611029070689.html",
+    "date": "2026年12月13日",
+    "day_week": "日",
+    "start_time": "14:00",
+    "venue": "東京都|旧東京音楽学校奏楽堂",
+    "official": false,
+    "sub_title": "〈N響メンバーによる 奏楽堂コンサートシリーズNo.73〉",
+    "prefecture": "東京都",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/746",
+    "public_url": "https://www.taitogeibun.net/sougakudou/oshirase/news/5477/",
+    "performers": [],
+    "prices": [
+      {
+        "name": "全指定席",
+        "price": "6000円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "オーケストラ・アンサンブル金沢 京都公演",
+    "url": "https://www.concertsquare.jp/blog/2026/202611058827684.html",
+    "date": "2026年12月13日",
+    "day_week": "日",
+    "start_time": "14:00",
+    "venue": "京都府|京都コンサートホール 大ホール",
+    "official": false,
+    "sub_title": "",
+    "prefecture": "京都府",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/982",
+    "public_url": "https://www.oek.jp/event/8813-2",
+    "performers": [],
+    "prices": [
+      {
+        "name": "S席",
+        "price": "7000円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "ディズニー･オン･クラシック",
+    "url": "https://www.concertsquare.jp/blog/2026/202611105992186.html",
+    "date": "2026年12月13日",
+    "day_week": "日",
+    "start_time": "14:00",
+    "venue": "愛知県|愛知県芸術劇場大ホール",
+    "official": false,
+    "sub_title": "～まほうの夜の音楽会 2026",
+    "prefecture": "愛知県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/2403",
+    "public_url": "https://eplus.jp/sf/detail/0051510042-P0031100P021001?P6=001",
+    "performers": [],
+    "prices": [
+      {
+        "name": "S席",
+        "price": "9800円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "パイプオルガン＆白鴎大学ハンドベルクワイア・クリスマスコンサート Vol.13",
+    "url": "https://www.concertsquare.jp/blog/2026/202611244981892.html",
+    "date": "2026年12月13日",
+    "day_week": "日",
+    "start_time": "14:00",
+    "venue": "栃木県|那須野が原ハーモニーホール",
+    "official": false,
+    "sub_title": "",
+    "prefecture": "栃木県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/1319",
+    "public_url": "https://www.nasu-hh.com/event_202612bell.html",
+    "performers": [],
+    "prices": [
+      {
+        "name": "自由席",
+        "price": "1200円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "横浜クラリネットアンサンブル🎄Xmasコンサート",
+    "url": "https://www.concertsquare.jp/blog/2026/202611043726446.html",
+    "date": "2026年12月13日",
+    "day_week": "日",
+    "start_time": "14:30",
+    "venue": "神奈川県|わかばダイバーシティスペースWakka （横浜市旭区）",
+    "official": true,
+    "sub_title": "ふわふわのシフォンケーキと珈琲もお楽しみに☕",
+    "prefecture": "神奈川県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/6512",
+    "public_url": "https://www.facebook.com/YokohamaClaEns",
+    "performers": [],
+    "prices": [
+      {
+        "name": "一般",
+        "price": "1500円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "ポートアイランドクラシック vol.63 桑早穂子クリスマスピアノコンサート",
+    "url": "https://www.concertsquare.jp/blog/2026/202611101324351.html",
+    "date": "2026年12月13日",
+    "day_week": "日",
+    "start_time": "14:30",
+    "venue": "兵庫県|日本芸術会館 サロン",
+    "official": true,
+    "sub_title": "",
+    "prefecture": "兵庫県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/2811",
+    "public_url": "https://www.art-center.jp/kobe/geikan/portisland63.html",
+    "performers": [],
+    "prices": [
+      {
+        "name": "予約",
+        "price": "1200円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "クリスマスコンサートin三次",
+    "url": "https://www.concertsquare.jp/blog/2026/202611245399256.html",
+    "date": "2026年12月13日",
+    "day_week": "日",
+    "start_time": "14:30",
+    "venue": "広島県|ヨシオカ楽器ホール",
+    "official": true,
+    "sub_title": "",
+    "prefecture": "広島県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/9257",
+    "public_url": null,
+    "performers": [],
+    "prices": [],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "アンサンブルKATOO第20回定期演奏会",
+    "url": "https://www.concertsquare.jp/blog/2026/202612028530058.html",
+    "date": "2026年12月13日",
+    "day_week": "日",
+    "start_time": "14:30",
+    "venue": "神奈川県|横浜みなとみらいホール 小ホール",
+    "official": false,
+    "sub_title": "",
+    "prefecture": "神奈川県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/229",
+    "public_url": "https://sound.jp/ekt/",
+    "performers": [],
+    "prices": [],
     "description": null,
     "program_hint": null
   }
