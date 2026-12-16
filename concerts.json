@@ -28,14 +28,51 @@
     "prefecture": "東京都",
     "hall_url": "https://www.concertsquare.jp/hall/detail/5159",
     "public_url": "https://artistjapan.co.jp/ajro_laboheme2026/",
-    "performers": [],
+    "performers": [
+      {
+        "role": "ロドルフォ",
+        "name": "村井良大"
+      },
+      {
+        "role": "コッリーネ",
+        "name": "梶田拓希"
+      },
+      {
+        "role": "マルチェッロ",
+        "name": "東山光明"
+      },
+      {
+        "role": "案内人・ショナール",
+        "name": "福井晶一"
+      },
+      {
+        "role": "ミミ",
+        "name": "柏木ひなた"
+      },
+      {
+        "role": "ムゼッタ",
+        "name": "北翔海莉"
+      },
+      {
+        "role": "ヴァイオリン",
+        "name": "花井悠希"
+      },
+      {
+        "role": "フルート",
+        "name": "林愛実"
+      },
+      {
+        "role": "ピアノ",
+        "name": "山本有紗"
+      }
+    ],
     "prices": [
       {
         "name": "SS席",
         "price": "12000円"
       }
     ],
-    "description": null,
+    "description": "オペラを朗読と生演奏でわかりやすく構成するリーディング・オペラシリーズの再演です。舞台は1830年代のパリ。詩人ロドルフォとお針子ミミの運命的な出逢いを軸に、芸術家たちの友情、恋、別れを描きます。草玲るなの上演台本と中村匡宏の音楽により、プッチーニの名作を現代的に再構成。ヴァイオリン、フルート、ピアノによる生演奏と、悲劇だけに終わらない希望を持つ物語が、深い感動へと導きます。",
     "program_hint": null
   },
   {
@@ -50,10 +87,19 @@
     "prefecture": "神奈川県",
     "hall_url": "https://www.concertsquare.jp/hall/detail/289",
     "public_url": "https://teket.jp/19738/77541?uid=suisui-concertsquare",
-    "performers": [],
+    "performers": [
+      {
+        "role": "指揮者",
+        "name": "石井裕望"
+      },
+      {
+        "role": "演奏",
+        "name": "よこはま水曜吹奏楽団"
+      }
+    ],
     "prices": [],
-    "description": null,
-    "program_hint": null
+    "description": "横浜市を拠点に平日水曜日に活動する、よこはま水曜吹奏楽団による第5回の冬の吹奏楽コンサートです。吹奏楽オリジナルの楽曲からクリスマスに関係する楽曲まで、幅広い年代の方が楽しめるプログラムをお届けします。石井裕望の指揮のもと、神奈川県立音楽堂で冬の音楽をお楽しみください。公演は二部構成で、開演前にはステージ上でプレコンサートを実施予定です。入場無料、teketによる全席指定制です。",
+    "program_hint": "プログラムをお届けします。石井裕望の指揮のもと、神奈川県立音楽堂で冬の音楽をお楽しみください。公演は二部構成で、開演前にはステージ上でプレコンサートを実施予定です。入場無料、teketによる全席指定制です。"
   },
   {
     "title": "Caféギンザ17 ～クリスマスは家族で銀ぶら",
@@ -67,15 +113,36 @@
     "prefecture": "東京都",
     "hall_url": "https://www.concertsquare.jp/hall/detail/735",
     "public_url": "https://www.ojihall.jp/concert/lineup/2026/20261216.html",
-    "performers": [],
+    "performers": [
+      {
+        "role": "指揮者",
+        "name": "福永一博"
+      },
+      {
+        "role": "作曲／ピアノ",
+        "name": "加藤昌則"
+      },
+      {
+        "role": "ヴァイオリン",
+        "name": "倉冨亮太"
+      },
+      {
+        "role": "チェロ",
+        "name": "佐藤晴真"
+      },
+      {
+        "role": "合唱",
+        "name": "ハルモニア・アンサンブル"
+      }
+    ],
     "prices": [
       {
         "name": "全席指定",
         "price": "4000円"
       }
     ],
-    "description": null,
-    "program_hint": null
+    "description": "作曲家・ピアニストの加藤昌則が店主を務める人気シリーズ「Caféギンザ」の17回目。マチネでは、倉冨亮太のヴァイオリン、佐藤晴真のチェロによるピアノ・トリオと、ハルモニア・アンサンブルの女声による響きを組み合わせます。ムソルグスキーの《展覧会の絵》から親しみ深い各曲を加藤昌則の編曲で味わい、山田耕筰の「赤とんぼ」、加藤昌則の「冬」、さらに「CHRISTMAS MEDLEY」まで、多彩な編成で楽しめるプログラムです。",
+    "program_hint": "プログラムです。"
   },
   {
     "title": "ミズキーホールウィークデーコンサートVol.17",
@@ -89,14 +156,19 @@
     "prefecture": "神奈川県",
     "hall_url": "https://www.concertsquare.jp/hall/detail/3866",
     "public_url": "https://www.townnews.co.jp/0103/2026/11/26/863557.html",
-    "performers": [],
+    "performers": [
+      {
+        "role": "コーラス",
+        "name": "アンサンブル・コノハ"
+      }
+    ],
     "prices": [
       {
         "name": "全席自由（一般・前売）",
         "price": "1000円"
       }
     ],
-    "description": null,
+    "description": "ミズキーホールで開催される「ウィークデーコンサートＶＯＬ．17」に、オペラやミュージカルなどの第一線で活躍するメンバーが集うコーラスグループ、アンサンブル・コノハが出演します。披露予定の曲には、「見上げてごらん夜の星を」「川の流れのように」「涙そうそう」「きよしこの夜」などが並びます。よく知られた楽曲を、歌声を通して楽しめる公演です。全席自由で、前売り・当日券とも一般1,000円（税込）。未就学児は入場できません。開演は午後2時です。",
     "program_hint": null
   },
   {
@@ -111,14 +183,19 @@
     "prefecture": "群馬県",
     "hall_url": "https://www.concertsquare.jp/hall/detail/1340",
     "public_url": "http://www.tamamura-bunka.or.jp/tcc/index2.html",
-    "performers": [],
+    "performers": [
+      {
+        "role": "弦楽アンサンブル",
+        "name": "エリザベート弦楽アンサンブル"
+      }
+    ],
     "prices": [
       {
         "name": "全席指定（光藍社会員先行割引）",
         "price": "4500円"
       }
     ],
-    "description": null,
+    "description": "特別なクリスマスシーズンを彩る素晴らしいコンサートが、玉村町文化センターで開催されます。エリザベート弦楽アンサンブルによる優美な弦楽の調べとともに、心に響く美しい名曲の数々をお楽しみいただけます。聖夜を前にした特別なひとときを、至高の音楽と共にお過ごしください。皆様のご来場を心よりお待ちしております。",
     "program_hint": null
   },
   {
@@ -133,14 +210,62 @@
     "prefecture": "東京都",
     "hall_url": "https://www.concertsquare.jp/hall/detail/1623",
     "public_url": "https://concert.piano.or.jp/concerts/34729",
-    "performers": [],
+    "performers": [
+      {
+        "role": "ピアノ",
+        "name": "坂本望"
+      }
+    ],
     "prices": [
       {
         "name": "一般",
         "price": "2500円"
       }
     ],
-    "description": null,
+    "description": "第586回若き巨匠シリーズとして、坂本望がピアノを演奏するリサイタルです。ベートーヴェンのピアノ・ソナタ第3番ハ長調Op.2-3に加え、ドビュッシー「前奏曲集 第1集」から「西風の見たもの」「亜麻色の髪の乙女」「沈める寺」ほかを取り上げます。原則毎月第一・第二・第三水曜日に、皆さまご存知の名曲を中心として、国内外で活躍するアーティストが上質なクラシック音楽を届けるシリーズです。",
+    "program_hint": null
+  },
+  {
+    "title": "リコーダー・アンサンブル 百花繚乱 Vol.9",
+    "url": "https://www.concertsquare.jp/blog/2026/202612166712102.html",
+    "date": "2026年12月16日",
+    "day_week": "水",
+    "start_time": "14:30",
+    "venue": "東京都|今井館聖書講堂",
+    "official": false,
+    "sub_title": "〈祈りと躍動のモザイク～イザークのミサと4本のリコーダーが紡ぐ音絵巻～〉",
+    "prefecture": "東京都",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/3170",
+    "public_url": "https://www.recorder.jp/events/261216.htm",
+    "performers": [
+      {
+        "role": "リコーダーアンサンブル",
+        "name": "リコーダーアンサンブル百花繚乱"
+      },
+      {
+        "role": "リコーダー",
+        "name": "安藤由香"
+      },
+      {
+        "role": "リコーダー",
+        "name": "高橋明日香"
+      },
+      {
+        "role": "リコーダー",
+        "name": "邉保陽一"
+      },
+      {
+        "role": "リコーダー",
+        "name": "細岡ゆき"
+      }
+    ],
+    "prices": [
+      {
+        "name": "前売り",
+        "price": "4500円"
+      }
+    ],
+    "description": "リコーダーアンサンブル百花繚乱によるコンサート。イザークのミサをはじめ、バードの編曲作品、コレッリやテレマン、コペラリオの作品を、４本のリコーダーが織りなす音色でお届けします。",
     "program_hint": null
   },
   {
@@ -155,15 +280,28 @@
     "prefecture": "東京都",
     "hall_url": "https://www.concertsquare.jp/hall/detail/5667",
     "public_url": "https://eplus.jp/sf/detail/4616860001-P0030001P021001?P1=0817",
-    "performers": [],
+    "performers": [
+      {
+        "role": "ヴァイオリン",
+        "name": "松本蘭"
+      },
+      {
+        "role": "ピアノ",
+        "name": "山中惇史"
+      },
+      {
+        "role": "バンドネオン",
+        "name": "北村聡"
+      }
+    ],
     "prices": [
       {
         "name": "全席自由",
         "price": "6000円"
       }
     ],
-    "description": null,
-    "program_hint": null
+    "description": "アート作品とのコラボレーションを行う「ギャラリーコンサート」シリーズの第13回公演です。通常のコンサートホールとは異なり、間近で演奏を聴きながら芸術作品も楽しめる公演として好評を得ています。作品からインスピレーションを受けて選曲されたプログラムを、ヴァイオリンの松本蘭、ピアノの山中惇史、バンドネオンの北村聡が奏でます。曲目は武満徹「妖精の距離」、カルロス・ガルデル「想いの届く日」、ラヴェル「ボレロ」ほか。展示作品は清川あさみ、名和晃平です。",
+    "program_hint": "プログラムを、ヴァイオリンの松本蘭、ピアノの山中惇史、バンドネオンの北村聡が奏でます。曲目は武満徹「妖精の距離」、カルロス・ガルデル「想いの届く日」、ラヴェル「ボレロ」ほか。展示作品は清川あさみ、名和晃平です。"
   },
   {
     "title": "奏楽堂企画「Welcome to...」",
@@ -2268,28 +2406,6 @@
     "public_url": "https://utaud1960-miho.wixsite.com/mysite/events-1",
     "performers": [],
     "prices": [],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "へびのね Christmas Concert 2026",
-    "url": "https://www.concertsquare.jp/blog/2026/202611132545101.html",
-    "date": "2026年12月18日",
-    "day_week": "金",
-    "start_time": "19:00",
-    "venue": "東京都|澤田写真館",
-    "official": true,
-    "sub_title": "",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/1926",
-    "public_url": "https://www.mitsuki-serpent.jp/information.html",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席自由（一般・前売）",
-        "price": "4000円"
-      }
-    ],
     "description": null,
     "program_hint": null
   },
@@ -5332,6 +5448,22 @@
     "program_hint": null
   },
   {
+    "title": "ノースウィンドオーケストラ",
+    "url": "https://www.concertsquare.jp/blog/2026/202612163997245.html",
+    "date": "2026年12月19日",
+    "day_week": "土",
+    "start_time": "17:30",
+    "venue": "群馬県|群馬県生涯学習センター　多目的ホール",
+    "official": true,
+    "sub_title": "クリスマスファミリーフェスタ2026",
+    "prefecture": "群馬県",
+    "public_url": "https://nwo2019.com/news/",
+    "performers": [],
+    "prices": [],
+    "description": null,
+    "program_hint": null
+  },
+  {
     "title": "第59回全同志社メサイア演奏会",
     "url": "https://www.concertsquare.jp/blog/2026/202610293188041.html",
     "date": "2026年12月19日",
@@ -5832,6 +5964,23 @@
     "day_week": "日",
     "start_time": "11:00",
     "venue": "愛知県|刈谷市総合文化センター 小ホール"
+  },
+  {
+    "title": "パイプオルガン・プロムナード・コンサート 第1623回 東方理紗(オルガン) 石原怜奈(フルート)",
+    "url": "https://www.concertsquare.jp/blog/2026/202612166109823.html",
+    "date": "2026年12月20日",
+    "day_week": "日",
+    "start_time": "11:00",
+    "venue": "茨城県|水戸芸術館エントランスホール",
+    "official": false,
+    "sub_title": "〈クリスマス・スペシャル〉",
+    "prefecture": "茨城県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/4252",
+    "public_url": "https://www.arttowermito.or.jp/hall/lineup/article_4801.html",
+    "performers": [],
+    "prices": [],
+    "description": null,
+    "program_hint": null
   },
   {
     "title": "桑山拓士ソロリサイタル(Musica Inventio主催)",
@@ -8069,45 +8218,6 @@
       {
         "name": "S席",
         "price": "5500円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "神戸大学混声合唱団アポロン 第64回定期演奏会",
-    "url": "https://www.concertsquare.jp/blog/2026/202612041708437.html",
-    "date": "2026年12月20日",
-    "day_week": "日",
-    "start_time": "15:00",
-    "venue": "兵庫県|東リ いたみホール(伊丹市立文化会館)大ホール",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "兵庫県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/129",
-    "public_url": "https://tiget.net/events/542777",
-    "performers": [],
-    "prices": [],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "MUSICALDA KUMAGAYA OPERA V0l.6　G.プッチーニ作曲　オペラ《蝶々夫人》（全３幕）文化庁／劇場・音楽堂等における子ども舞台芸術鑑賞体験支援事業",
-    "url": "https://www.concertsquare.jp/blog/2026/202612049885978.html",
-    "date": "2026年12月20日",
-    "day_week": "日",
-    "start_time": "15:00",
-    "venue": "埼玉県|熊谷文化創造館さくらめいと 太陽のホール",
-    "official": false,
-    "sub_title": "MUSICALDA KUMAGAYA OPERA V0l.6　G.プッチーニ作曲　オペラ《蝶々夫人》（全３幕）文化庁／劇場・音楽堂等における子ども舞台芸術鑑賞体験支援事業",
-    "prefecture": "埼玉県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/505",
-    "public_url": "https://yayoitoriki.com/event/261220/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席指定",
-        "price": "8000円"
       }
     ],
     "description": null,
