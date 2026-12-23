@@ -17,6 +17,28 @@
     "program_hint": null
   },
   {
+    "title": "クロマチックハーモニカ 南里沙 あけましておめでとうコンサート",
+    "url": "https://www.concertsquare.jp/blog/2027/2026113061975.html",
+    "date": "2027年01月03日",
+    "day_week": "日",
+    "start_time": "13:30",
+    "venue": "兵庫県|兵庫県立芸術文化センター 神戸女学院小ホール",
+    "official": true,
+    "sub_title": "〜ハーモニカ誕生200周年〜 新しい年のはじまりを、ハーモニカの音色とともに",
+    "prefecture": "兵庫県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/168",
+    "public_url": "https://minamirisa.com",
+    "performers": [],
+    "prices": [
+      {
+        "name": "自由席",
+        "price": "3000円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
     "title": "藝術文化の薫るまちコンサート ヘンデル メサイア",
     "url": "https://www.concertsquare.jp/blog/2027/202611231480246.html",
     "date": "2027年02月14日",
@@ -30,741 +52,6 @@
     "public_url": "https://www.hino-kaikan.jp/event/84357/",
     "performers": [],
     "prices": [],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "Daiwa House PRESENTS 熊川哲也 K-BALLET TOKYO",
-    "url": "https://www.concertsquare.jp/blog/2026/202612174365322.html",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "13:00",
-    "venue": "東京都|東京建物ブリリアホール (豊島区立芸術文化劇場)",
-    "official": false,
-    "sub_title": "Winter Tour 2026 『くるみ割り人形』",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/1878",
-    "public_url": "https://www.k-ballet.co.jp/performance/2026nutcracker.html",
-    "performers": [],
-    "prices": [
-      {
-        "name": "S席",
-        "price": "16800円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "トランペット・ピアノ Duo クリスマスコンサート",
-    "url": "https://www.concertsquare.jp/blog/2026/202611053378327.html",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "14:00",
-    "venue": "福岡県|箱崎水族館喫茶室",
-    "official": true,
-    "sub_title": "心に響く、冬のひととき",
-    "prefecture": "福岡県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/3064",
-    "public_url": "https://teket.jp/20531/82267",
-    "performers": [],
-    "prices": [],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "大澤美穂 2026 感謝の集いコンサート",
-    "url": "https://www.concertsquare.jp/blog/2026/202612044523766.html",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "14:00",
-    "venue": "東京都|ベヒシュタイン セントラム東京 ザール",
-    "official": true,
-    "sub_title": "音楽でつながる、感謝のひととき",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/3619",
-    "public_url": "https://mihoosawa.abacusai.app",
-    "performers": [],
-    "prices": [
-      {
-        "name": "チケット",
-        "price": "5500円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "高松亜衣 オーケストラコンサート Colorful",
-    "url": "https://www.concertsquare.jp/blog/2026/202612142242992.html",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "14:00",
-    "venue": "東京都|東京オペラシティ コンサートホール：タケミツ メモリアル",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/862",
-    "public_url": "https://www.tacticart-orchestra.com/261222",
-    "performers": [],
-    "prices": [
-      {
-        "name": "VIP席（特典付き）",
-        "price": "12000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "トランペット・ピアノ Duo クリスマスコンサート ～心に響く、冬のひととき～",
-    "url": "https://www.concertsquare.jp/blog/2026/202612195062617.html",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "14:00",
-    "venue": "福岡県|箱崎水族館喫茶室",
-    "official": true,
-    "sub_title": "",
-    "prefecture": "福岡県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/3064",
-    "public_url": "https://tiget.net/events/548736",
-    "performers": [],
-    "prices": [],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "サロンコンサートVol.18 弦楽四重奏の愉しみ",
-    "url": "https://www.concertsquare.jp/blog/2026/202610132283547.html",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "14:00",
-    "venue": "兵庫県|みつなかホール1F文化サロン",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "兵庫県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/5150",
-    "public_url": "https://www.kawanishi-bunka-sports.com/bunka/kouen/1/2176.html",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席自由席",
-        "price": "2000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "BRASS BReeZe LIVE &PARTY 年末第感謝祭2026",
-    "url": "https://teket.jp/6358/81158",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "14:00",
-    "venue": "東京都|ドルチェ楽器 東京店　アーティストサロン”Dolce”"
-  },
-  {
-    "title": "トランペット・ピアノ Duo クリスマスコンサート",
-    "url": "https://www.concertsquare.jp/blog/2026/202612152196286.html",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "14:30",
-    "venue": "福岡県|箱崎水族館喫茶室",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "福岡県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/3064",
-    "public_url": "https://machiiko.jp/events/51327581-68f7-48b0-baa9-1d547fa17313/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "入場料（ワンドリンク付き）",
-        "price": "2500円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "甲子園学院中学校・高等学校吹奏楽部　第2 1回定期演奏会",
-    "url": "https://www.concertsquare.jp/blog/2026/202612045301242.html",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "18:00",
-    "venue": "兵庫県|兵庫県立芸術文化センター KOBELCO大ホール",
-    "official": false,
-    "sub_title": "甲子園学院中学校・高等学校吹奏楽部　第2 1回定期演奏会",
-    "prefecture": "兵庫県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/167",
-    "public_url": "https://www1.gcenter-hyogo.jp/contents_parts/ConcertDetail.aspx?kid=5066111218&sid=0000000001",
-    "performers": [],
-    "prices": [
-      {
-        "name": "A席",
-        "price": "1000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "オリーブ･コンソート",
-    "url": "https://www.concertsquare.jp/blog/2026/202608178355418.html",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "18:00",
-    "venue": "東京都|としま区民センター 多目的ホール",
-    "official": false,
-    "sub_title": "1500～1600年におけるコンソート音楽",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/4213",
-    "public_url": "https://eplus.jp/sf/detail/4563360001-P0030001P021001?P1=0817",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席自由(一般)",
-        "price": "6000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "クリスマス・パイプオルガン・コンサート2026",
-    "url": "https://www.concertsquare.jp/blog/2026/202608203321705.html",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "18:00",
-    "venue": "神奈川県|横浜みなとみらいホール",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "神奈川県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/242",
-    "public_url": "https://yokohama-minatomiraihall.jp/concert/archive/recommend/2026/12/4720.html",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席指定（一般）",
-        "price": "3000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "BRASS BReeZe LIVE &PARTY 年末第感謝祭2026",
-    "url": "https://teket.jp/6358/81158",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "18:00",
-    "venue": "東京都|ドルチェ楽器 東京店　アーティストサロン”Dolce”"
-  },
-  {
-    "title": "ディズニー･オン･クラシック",
-    "url": "https://www.concertsquare.jp/blog/2026/202612062087831.html",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "18:00",
-    "venue": "東京都|J:COMホール八王子",
-    "official": false,
-    "sub_title": "～まほうの夜の音楽会 2026 Let It Go ～扉をひらけ",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/653",
-    "public_url": "https://sunrisetokyo.com/detail/34729/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "S席",
-        "price": "9800円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "キーウ・クラシック・バレエ くるみ割り人形 全幕",
-    "url": "https://www.concertsquare.jp/blog/2026/202605159009126.html",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "18:30",
-    "venue": "東京都|武蔵野市民文化会館 大ホール",
-    "official": false,
-    "sub_title": "くるみ割り人形 全幕",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/912",
-    "public_url": "https://maichike.com/o/1881/cart_performances/1469304819",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席指定",
-        "price": "4800円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "チャイコフスキー･バレエ劇場「くるみ割り人形」",
-    "url": "https://www.concertsquare.jp/blog/2026/202606112396983.html",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "18:30",
-    "venue": "愛知県|愛知県芸術劇場 大ホール",
-    "official": false,
-    "sub_title": "美しくドラマティックな名曲とともに織りなす聖夜のファンタジー",
-    "prefecture": "愛知県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/2403",
-    "public_url": "https://cte.jp/event/ballet1222/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "S席",
-        "price": "11000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "川井郁子 ヴァイオリン・コンサート",
-    "url": "https://www.concertsquare.jp/blog/2026/202608276271954.html",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "18:30",
-    "venue": "愛知県|東海市芸術劇場",
-    "official": false,
-    "sub_title": "〈デビュー25周年〉",
-    "prefecture": "愛知県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/2411",
-    "public_url": "https://www.min-on.or.jp/play/detail_241126_.html",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席",
-        "price": "5500円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "DRUM TAO",
-    "url": "https://www.concertsquare.jp/blog/2026/202609197863990.html",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "18:30",
-    "venue": "宮崎県|メディキット県民文化センター 演劇ホール",
-    "official": false,
-    "sub_title": "2026「THE HUMAN」12月九州 凱旋ツアー",
-    "prefecture": "宮崎県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/3114",
-    "public_url": "https://www.drum-tao.com/archives/schedule/4452",
-    "performers": [],
-    "prices": [
-      {
-        "name": "プレミアムシート",
-        "price": "12000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "札幌交響楽団 札響浦河公演",
-    "url": "https://www.concertsquare.jp/blog/2026/202609261687776.html",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "18:30",
-    "venue": "北海道|浦河町総合文化会館 文化ホール",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "北海道",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/3260",
-    "public_url": "https://www.sso.or.jp/concerts/2026/12/post-713/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席自由（一般・前売）",
-        "price": "3000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "第76回チャリティーコンサート「メサイア」",
-    "url": "https://www.concertsquare.jp/blog/2026/202610092286070.html",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "18:30",
-    "venue": "東京都|すみだトリフォニーホール 大ホール",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/684",
-    "public_url": "https://prtimes.jp/main/html/rd/p/000000009.000178375.html",
-    "performers": [],
-    "prices": [
-      {
-        "name": "SS席",
-        "price": "10000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "三上亮ヴァイオリンリサイタル",
-    "url": "https://www.concertsquare.jp/blog/2026/202612051395498.html",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "18:45",
-    "venue": "広島県|東区民文化センター　スタジオ1",
-    "official": false,
-    "sub_title": "三上亮ヴァイオリンリサイタル",
-    "prefecture": "広島県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/2955",
-    "public_url": "http://ryomikami.com/index.php/news/archives/33",
-    "performers": [],
-    "prices": [
-      {
-        "name": "一般",
-        "price": "3500円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "クリスマス·ラブ·コンサート",
-    "url": "https://www.concertsquare.jp/blog/2026/202611075959136.html",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "19:00",
-    "venue": "東京都|新宿区立 新宿文化センター 大ホール",
-    "official": true,
-    "sub_title": "第20回　熊本地震のためのCharity",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/803",
-    "public_url": null,
-    "performers": [],
-    "prices": [],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "POLA presents 渋谷慶一郎 ピアノソロ・コンサート 2026",
-    "url": "https://www.concertsquare.jp/blog/2026/202611123880873.html",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "19:00",
-    "venue": "大阪府|ザ・フェニックスホール",
-    "official": true,
-    "sub_title": "",
-    "prefecture": "大阪府",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/422",
-    "public_url": "https://atak.jp/news/20260924_1/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "SS席",
-        "price": "11000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "【一般販売】高松亜衣オーケストラコンサート Colorful",
-    "url": "https://www.concertsquare.jp/blog/2026/202612163687748.html",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "19:00",
-    "venue": "東京都|東京オペラシティ コンサートホール：タケミツ メモリアル",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/862",
-    "public_url": "https://musicnews.lflc.jp/concerts/hall_9bd95bf2fe93d03b",
-    "performers": [],
-    "prices": [
-      {
-        "name": "VIP席",
-        "price": "12000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "渡邊順生チェンバロ音楽シリーズ2026 vol.5",
-    "url": "https://www.concertsquare.jp/blog/2026/202605156624746.html",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "19:00",
-    "venue": "東京都|今井館 聖書講堂",
-    "official": false,
-    "sub_title": "バッハの息子たちによるヴィオラ・ダ・ガンバソナタ集",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/3170",
-    "public_url": "https://www.cembalo.com/concert/cembalo-music-series-2026/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席自由一般",
-        "price": "4500円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "新日本フィルハーモニー交響楽団 ベートーヴェン：交響曲第9番《合唱付き》",
-    "url": "https://www.concertsquare.jp/blog/2026/2026052218908.html",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "19:00",
-    "venue": "埼玉県|所沢市民文化センターミューズ アークホール(大ホール)",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "埼玉県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/518",
-    "public_url": "https://www.muse-tokorozawa.or.jp/event/detail/20261222/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席指定 S席",
-        "price": "9300円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "読売日本交響楽団 第698回名曲シリーズ",
-    "url": "https://www.concertsquare.jp/blog/2026/202605221112204.html",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "19:00",
-    "venue": "東京都|サントリーホール 大ホール",
-    "official": false,
-    "sub_title": "「第九」",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/676",
-    "public_url": "https://yomikyo.or.jp/2026/04/20262027-2.php",
-    "performers": [],
-    "prices": [
-      {
-        "name": "S席",
-        "price": "11000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "NHK交響楽団 ベートーヴェン 「第9」演奏会",
-    "url": "https://www.concertsquare.jp/blog/2026/202606024590317.html",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "19:00",
-    "venue": "東京都|NHKホール",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/637",
-    "public_url": "https://www.nhkso.or.jp/concert/20261222.html",
-    "performers": [],
-    "prices": [
-      {
-        "name": "S席",
-        "price": "17000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "東京佼成ウインドオーケストラ",
-    "url": "https://www.concertsquare.jp/blog/2026/2026081961639.html",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "19:00",
-    "venue": "東京都|東京芸術劇場 コンサートホール",
-    "official": false,
-    "sub_title": "ファンタスティック☆クリスマス2026～吹奏楽で聴く人類の宝「第九」～",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/865",
-    "public_url": "https://www.tkwo.jp/concert/others/20261222-xmas.html",
-    "performers": [],
-    "prices": [
-      {
-        "name": "S席ペア（限定100組）",
-        "price": "13000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "Erde Quartet",
-    "url": "https://www.concertsquare.jp/blog/2026/202609261970828.html",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "19:00",
-    "venue": "東京都|マリーコンツェルト",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/1712",
-    "public_url": "https://www.tmso.or.jp/j/concert/detail/detail.php?id=4251",
-    "performers": [],
-    "prices": [
-      {
-        "name": "自由席（一般）",
-        "price": "3500円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "【12/22ムジカーザ】イギリス歌曲公演「ブライス先生の物語 －禅、俳句を世界に伝えた英国人」",
-    "url": "https://teket.jp/4898/79460",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "19:00",
-    "venue": "東京都|ムジカーザ (Musicasa)"
-  },
-  {
-    "title": "湧き出る詩情 シューベルト室内楽演奏会",
-    "url": "https://www.concertsquare.jp/blog/2026/202611042707262.html",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "19:00",
-    "venue": "東京都|浜離宮朝日ホール",
-    "official": false,
-    "sub_title": "〈KEN AISO presents〉",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/905",
-    "public_url": "http://www.millionconcert.co.jp/concert/detail/2026_12/guide/261221aiso_schubert.html",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席自由（一般）",
-        "price": "5000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "東亮汰･広田勇樹･髙木竜馬ピアノトリオ",
-    "url": "https://www.concertsquare.jp/blog/2026/202611052472755.html",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "19:00",
-    "venue": "神奈川県|横浜みなとみらいホール 小ホール",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "神奈川県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/229",
-    "public_url": "https://ryomatakagi.com/concert/1360",
-    "performers": [],
-    "prices": [
-      {
-        "name": "SS席",
-        "price": "6000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "JNO室内楽シリーズ2026 チェロ・カルテット",
-    "url": "https://www.concertsquare.jp/blog/2026/202611088885890.html",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "19:00",
-    "venue": "愛知県|電気文化会館 ザ･コンサートホール",
-    "official": false,
-    "sub_title": "JNO Chamber Colors クリスマスコンサート",
-    "prefecture": "愛知県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/25",
-    "public_url": "https://www.jno.co.jp/ja/concert/t0u850x63p1qe18jnythpt8r",
-    "performers": [],
-    "prices": [
-      {
-        "name": "ペア席",
-        "price": "9500円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "さくら弦楽四重奏団 2026",
-    "url": "https://www.concertsquare.jp/blog/2026/202611232448168.html",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "19:00",
-    "venue": "東京都|豊洲シビックセンターホール",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/1915",
-    "public_url": "https://www.kcf.or.jp/tiara/event/detail/?id=9721",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席自由",
-        "price": "4000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "ヴァイオリニストのためのフィクション vol.2",
-    "url": "https://www.concertsquare.jp/blog/2026/202612054331567.html",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "19:15",
-    "venue": "東京都|両国門天ホール",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/1035",
-    "public_url": "http://www.monten.jp/20261222",
-    "performers": [],
-    "prices": [
-      {
-        "name": "一般",
-        "price": "3000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "水野斗希 無伴奏コントラバス",
-    "url": "https://www.concertsquare.jp/blog/2026/202612055826805.html",
-    "date": "2026年12月22日",
-    "day_week": "火",
-    "start_time": "19:15",
-    "venue": "東京都|日暮里サニーホール コンサートサロン",
-    "official": false,
-    "sub_title": "Quintet Leaf リサイタル・シリーズ第3回",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/882",
-    "public_url": "https://www.sunny-move.jp/sunny/eventinfo/index.html",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席自由（一般）",
-        "price": "3000円"
-      }
-    ],
     "description": null,
     "program_hint": null
   },
@@ -2628,6 +1915,28 @@
       {
         "name": "一般",
         "price": "3000円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "瀧上典彦 サクソフォーンリサイタル",
+    "url": "https://www.concertsquare.jp/blog/2026/202612238914821.html",
+    "date": "2026年12月24日",
+    "day_week": "木",
+    "start_time": "19:00",
+    "venue": "東京都|東京オペラシティ リサイタルホール",
+    "official": false,
+    "sub_title": "",
+    "prefecture": "東京都",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/968",
+    "public_url": "https://www.operacity.jp/concert/calendar/detail.php?id=18031",
+    "performers": [],
+    "prices": [
+      {
+        "name": "全席自由（一般）",
+        "price": "4000円"
       }
     ],
     "description": null,
@@ -7085,6 +6394,28 @@
     "program_hint": null
   },
   {
+    "title": "ふたりの音楽会10",
+    "url": "https://www.concertsquare.jp/blog/2026/202612233765847.html",
+    "date": "2026年12月27日",
+    "day_week": "日",
+    "start_time": "14:00",
+    "venue": "東京都|東京オペラシティ リサイタルホール",
+    "official": false,
+    "sub_title": "デュオ結成30周年",
+    "prefecture": "東京都",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/968",
+    "public_url": "https://www.operacity.jp/concert/calendar/detail.php?id=18034",
+    "performers": [],
+    "prices": [
+      {
+        "name": "全席自由（一般）",
+        "price": "4000円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
     "title": "東京都交響楽団 都響スペシャル「第九」（12/27）",
     "url": "https://www.concertsquare.jp/blog/2026/202605278275658.html",
     "date": "2026年12月27日",
@@ -8163,6 +7494,604 @@
     "public_url": "https://www.confetti-web.com/events/18790",
     "performers": [],
     "prices": [],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "TAKUYA TANIGUCHI THE TAIKOIST CONCERT",
+    "url": "https://www.concertsquare.jp/blog/2026/202608194733008.html",
+    "date": "2026年12月27日",
+    "day_week": "日",
+    "start_time": "17:00",
+    "venue": "福井県|ハートピア春江 ハートピアホール",
+    "official": false,
+    "sub_title": "燿-YOU-",
+    "prefecture": "福井県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/4138",
+    "public_url": "https://eplus.jp/sf/detail/4582370001",
+    "performers": [],
+    "prices": [
+      {
+        "name": "全席自由",
+        "price": "6000円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "早稲田大学女声合唱団 第8回定期演奏会",
+    "url": "https://teket.jp/7879/78477",
+    "date": "2026年12月27日",
+    "day_week": "日",
+    "start_time": "17:00",
+    "venue": "埼玉県|川口総合文化センター・リリア 山伸サステインホール(音楽ホール)"
+  },
+  {
+    "title": "上智大学吹奏楽研究会　第64回定期演奏会",
+    "url": "https://teket.jp/424/81332",
+    "date": "2026年12月27日",
+    "day_week": "日",
+    "start_time": "17:00",
+    "venue": "埼玉県|戸田市文化会館"
+  },
+  {
+    "title": "ディズニー･オン･クラシック",
+    "url": "https://www.concertsquare.jp/blog/2026/202611112482366.html",
+    "date": "2026年12月27日",
+    "day_week": "日",
+    "start_time": "17:00",
+    "venue": "静岡県|アクトシティ浜松 大ホール",
+    "official": false,
+    "sub_title": "～まほうの夜の音楽会 2026",
+    "prefecture": "静岡県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/552",
+    "public_url": "https://www.tv-sdt.co.jp/event/?seq=805",
+    "performers": [],
+    "prices": [
+      {
+        "name": "S席",
+        "price": "9300円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "岡山大学ギターアンサンブル部第59回秋季定期演奏会",
+    "url": "https://www.concertsquare.jp/blog/2026/202609118313313.html",
+    "date": "2026年12月27日",
+    "day_week": "日",
+    "start_time": "18:00",
+    "venue": "岡山県|岡山芸術創造劇場 ハレノワ 中劇場",
+    "official": true,
+    "sub_title": "",
+    "prefecture": "岡山県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/3932",
+    "public_url": null,
+    "performers": [],
+    "prices": [],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "實川風(ピアノ) ゴルトベルク変奏曲BWV988 特別演奏会2026",
+    "url": "https://www.concertsquare.jp/blog/2026/202610312802423.html",
+    "date": "2026年12月27日",
+    "day_week": "日",
+    "start_time": "18:00",
+    "venue": "東京都|渋谷美竹サロン",
+    "official": false,
+    "sub_title": "",
+    "prefecture": "東京都",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/3684",
+    "public_url": "https://mitakesayaka.com/event/22905/",
+    "performers": [],
+    "prices": [
+      {
+        "name": "一般・全席自由席",
+        "price": "5000円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "木村鳳雅 & 石川朔太郎 デュオリサイタル 山口公演",
+    "url": "https://www.concertsquare.jp/blog/2026/202612062722651.html",
+    "date": "2026年12月27日",
+    "day_week": "日",
+    "start_time": "19:00",
+    "venue": "山口県|下関市生涯学習プラザ 風のホール(小ホール)",
+    "official": false,
+    "sub_title": "",
+    "prefecture": "山口県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/2971",
+    "public_url": "https://s-dreamship.jp/event/%e6%9c%a8%e6%9d%91%e9%b3%b3%e9%9b%85%e3%83%bb%e7%9f%b3%e5%b7%9d%e6%9c%94%e5%a4%aa%e9%83%8e%e3%83%87%e3%83%a5%e3%82%aa%e3%83%aa%e3%82%b5%e3%82%a4%e3%82%bf%e3%83%ab/",
+    "performers": [],
+    "prices": [
+      {
+        "name": "全席自由（一般）",
+        "price": "2000円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "脇村音楽企画第16回室内楽演奏会重奏シリーズVol.9 金木犀シリーズVol.3",
+    "url": "https://teket.jp/10817/79922",
+    "date": "2026年12月27日",
+    "day_week": "日",
+    "start_time": "19:00",
+    "venue": "神奈川県|鶴見区民文化センター サルビアホール 3階　音楽ホール"
+  },
+  {
+    "title": "NoteTrailマリンバフェスティバル2026 小嶋義貴ソロリサイタル",
+    "url": "https://www.concertsquare.jp/blog/2026/202611273161438.html",
+    "date": "2026年12月27日",
+    "day_week": "日",
+    "start_time": "19:00",
+    "venue": "神奈川県|Note Trail 音楽サロン",
+    "official": false,
+    "sub_title": "〈マリンバとピアノで紡ぐ音の世界〉",
+    "prefecture": "神奈川県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/6033",
+    "public_url": "https://bluemallet.jugem.jp/?eid=1627",
+    "performers": [],
+    "prices": [
+      {
+        "name": "全席自由（学生）",
+        "price": "2500円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "2026年香川支部入賞者記念コンサート",
+    "url": "https://www.concertsquare.jp/blog/2026/202610155861867.html",
+    "date": "2026年12月28日",
+    "day_week": "月",
+    "start_time": "10:00",
+    "venue": "香川県|香川県県民ホール レクザムホール 大ホール",
+    "official": false,
+    "sub_title": "",
+    "prefecture": "香川県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/2979",
+    "public_url": "https://concert.piano.or.jp/concerts/35815",
+    "performers": [],
+    "prices": [],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "ピティナ石川県支部40周年記念コンサート",
+    "url": "https://www.concertsquare.jp/blog/2026/202611075778115.html",
+    "date": "2026年12月28日",
+    "day_week": "月",
+    "start_time": "10:15",
+    "venue": "石川県|石川県立音楽堂 コンサートホール",
+    "official": false,
+    "sub_title": "",
+    "prefecture": "石川県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/196",
+    "public_url": "https://concert.piano.or.jp/concerts/35946",
+    "performers": [],
+    "prices": [],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "ヒビキpiano 俺のFINAL in 2026プレミアムコンサート",
+    "url": "https://www.concertsquare.jp/blog/2026/202609203112872.html",
+    "date": "2026年12月28日",
+    "day_week": "月",
+    "start_time": "13:10",
+    "venue": "東京都|Grand Maison ORENO",
+    "official": false,
+    "sub_title": "",
+    "prefecture": "東京都",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/5076",
+    "public_url": "https://eplus.jp/sf/detail/4593050001",
+    "performers": [],
+    "prices": [
+      {
+        "name": "全席指定(一般)",
+        "price": "16000円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "石井丈琉ピアノリサイタル",
+    "url": "https://www.concertsquare.jp/blog/2026/202612061450569.html",
+    "date": "2026年12月28日",
+    "day_week": "月",
+    "start_time": "14:00",
+    "venue": "大阪府|吹田市文化会館メイシアター 小ホール",
+    "official": false,
+    "sub_title": "優勝記念リサイタル",
+    "prefecture": "大阪府",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/443",
+    "public_url": "https://beethoven-asia.com/%e7%9f%b3%e4%ba%95%e4%b8%88%e7%90%89%e3%83%94%e3%82%a2%e3%83%8e%e3%83%aa%e3%82%b5%e3%82%a4%e3%82%bf%e3%83%ab%ef%bd%9c2026%e5%b9%b412%e6%9c%8828%e6%97%a5%ef%bd%9c%e5%84%aa%e5%8b%9d%e8%a8%98%e5%bf%b5/",
+    "performers": [],
+    "prices": [],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "モーツアルトから広がる音楽の贈り物",
+    "url": "https://www.concertsquare.jp/blog/2026/202612067404113.html",
+    "date": "2026年12月28日",
+    "day_week": "月",
+    "start_time": "14:00",
+    "venue": "神奈川県|セレレム  音楽館  （長津田駅より徒歩5分）",
+    "official": false,
+    "sub_title": "モーツアルトから広がる音楽の贈り物",
+    "prefecture": "神奈川県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/2156",
+    "public_url": "https://senzoku-d.jp/news-post/%E3%83%A2%E3%83%BC%E3%83%84%E3%82%A2%E3%83%AB%E3%83%88%E3%81%8B%E3%82%89%E5%BA%83%E3%81%8C%E3%82%8B%E9%9F%B3%E6%A5%BD%E3%81%AE%E8%B4%88%E3%82%8A%E7%89%A9/",
+    "performers": [],
+    "prices": [
+      {
+        "name": "入場料",
+        "price": "2000円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "ウクライナ国立歌劇場管弦楽団 第九＆運命",
+    "url": "https://www.concertsquare.jp/blog/2026/202606124564615.html",
+    "date": "2026年12月28日",
+    "day_week": "月",
+    "start_time": "14:00",
+    "venue": "神奈川県|横浜みなとみらいホール 大ホール",
+    "official": false,
+    "sub_title": "ウクライナの誇る名門による魂の咆哮",
+    "prefecture": "神奈川県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/242",
+    "public_url": "https://kanagawa-geikyo.com/concert/concert-9244/",
+    "performers": [],
+    "prices": [
+      {
+        "name": "S席",
+        "price": "14000円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "奇跡のチェロ･アンサンブル",
+    "url": "https://www.concertsquare.jp/blog/2026/202607306186927.html",
+    "date": "2026年12月28日",
+    "day_week": "月",
+    "start_time": "14:00",
+    "venue": "大阪府|住友生命いずみホール",
+    "official": false,
+    "sub_title": "2026",
+    "prefecture": "大阪府",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/2563",
+    "public_url": "https://kyodo-osaka.co.jp/search/detail/12666",
+    "performers": [],
+    "prices": [
+      {
+        "name": "全席指定",
+        "price": "6800円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "廣田健人×本居遼也 Duo Recital",
+    "url": "https://teket.jp/18275/76594",
+    "date": "2026年12月28日",
+    "day_week": "月",
+    "start_time": "14:00",
+    "venue": "千葉県|FOREST HALL"
+  },
+  {
+    "title": "外山啓介 ピアノコンサート",
+    "url": "https://www.concertsquare.jp/blog/2026/202610228823403.html",
+    "date": "2026年12月28日",
+    "day_week": "月",
+    "start_time": "14:00",
+    "venue": "東京都|東京都庭園美術館 本館大広間",
+    "official": false,
+    "sub_title": "〈旧朝香宮邸 東京都庭園美術館コンサート2026 第1回〉",
+    "prefecture": "東京都",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/5796",
+    "public_url": "https://www.teien-art-museum.ne.jp/event/concert_2026_1228/",
+    "performers": [],
+    "prices": [
+      {
+        "name": "全席自由",
+        "price": "5500円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "コルクマズ・ジャン・サーラム＆島田隼 ピアノジョイントコンサート",
+    "url": "https://www.concertsquare.jp/blog/2026/20261121682670.html",
+    "date": "2026年12月28日",
+    "day_week": "月",
+    "start_time": "14:00",
+    "venue": "神奈川県|横浜市港北区民文化センター ミズキーホール",
+    "official": false,
+    "sub_title": "",
+    "prefecture": "神奈川県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/3866",
+    "public_url": "https://jp.yamaha.com/sp/pianist-lounge/concert/",
+    "performers": [],
+    "prices": [
+      {
+        "name": "全席指定",
+        "price": "3000円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "東京シティ・フィルハーモニック管弦楽団 第九特別演奏会2026",
+    "url": "https://www.concertsquare.jp/blog/2026/202607183456703.html",
+    "date": "2026年12月28日",
+    "day_week": "月",
+    "start_time": "15:00",
+    "venue": "東京都|東京オペラシティ コンサートホール",
+    "official": false,
+    "sub_title": "",
+    "prefecture": "東京都",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/862",
+    "public_url": "https://www.cityphil.jp/concert/detail.php?id=755&",
+    "performers": [],
+    "prices": [
+      {
+        "name": "S席",
+        "price": "9000円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "みんなで弾く、歌う、年越しコンサート",
+    "url": "https://teket.jp/19957/78795",
+    "date": "2026年12月28日",
+    "day_week": "月",
+    "start_time": "15:30",
+    "venue": "千葉県|J:COM浦安音楽ホール ハーモニーホール"
+  },
+  {
+    "title": "医科学生ウィンドオーケストラ",
+    "url": "https://www.concertsquare.jp/blog/2026/202609125794139.html",
+    "date": "2026年12月28日",
+    "day_week": "月",
+    "start_time": "16:00",
+    "venue": "東京都|パルテノン多摩 大ホール",
+    "official": true,
+    "sub_title": "第13回演奏会",
+    "prefecture": "東京都",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/702",
+    "public_url": "https://www.ikasui.info/",
+    "performers": [],
+    "prices": [],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "埼玉大学管弦楽団",
+    "url": "https://www.concertsquare.jp/blog/2026/202610042655514.html",
+    "date": "2026年12月28日",
+    "day_week": "月",
+    "start_time": "16:00",
+    "venue": "埼玉県|RaiBoC Hall（市民会館おおみや）大ホール",
+    "official": true,
+    "sub_title": "第110回定期演奏会",
+    "prefecture": "埼玉県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/3524",
+    "public_url": null,
+    "performers": [],
+    "prices": [
+      {
+        "name": "前売券：一般",
+        "price": "700円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "オールスター 紅白オペラ歌合戦2026",
+    "url": "https://www.concertsquare.jp/blog/2026/202607277929578.html",
+    "date": "2026年12月28日",
+    "day_week": "月",
+    "start_time": "16:00",
+    "venue": "大阪府|ザ・シンフォニーホール",
+    "official": false,
+    "sub_title": "",
+    "prefecture": "大阪府",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/421",
+    "public_url": "https://www.symphonyhall.jp/event/2024138856/",
+    "performers": [],
+    "prices": [
+      {
+        "name": "S",
+        "price": "8800円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "名古屋大学交響楽団　第131回定期演奏会",
+    "url": "https://www.concertsquare.jp/blog/2026/202612066663576.html",
+    "date": "2026年12月28日",
+    "day_week": "月",
+    "start_time": "17:00",
+    "venue": "愛知県|刈谷市総合文化センター 大ホール",
+    "official": false,
+    "sub_title": "名古屋大学交響楽団　第131回定期演奏会",
+    "prefecture": "愛知県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/16",
+    "public_url": "https://www.kariya-bunka.jp/event/45679/",
+    "performers": [],
+    "prices": [
+      {
+        "name": "自由席",
+        "price": "1000円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "第6回 芸大コンサート",
+    "url": "https://www.concertsquare.jp/blog/2026/202612067063514.html",
+    "date": "2026年12月28日",
+    "day_week": "月",
+    "start_time": "17:00",
+    "venue": "福岡県|黒崎ひびしんホール 中ホール",
+    "official": false,
+    "sub_title": "第6回 芸大コンサート",
+    "prefecture": "福岡県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/3069",
+    "public_url": "https://www.kurosaki-bunka.jp/event/",
+    "performers": [],
+    "prices": [
+      {
+        "name": "一般",
+        "price": "2000円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "葉加瀬太郎 コンサートツアー 2026",
+    "url": "https://www.concertsquare.jp/blog/2026/202604151007608.html",
+    "date": "2026年12月28日",
+    "day_week": "月",
+    "start_time": "17:00",
+    "venue": "東京都|東京国際フォーラム ホールA",
+    "official": false,
+    "sub_title": "",
+    "prefecture": "東京都",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/867",
+    "public_url": "https://kyodotokyo.com/hakase26tour_forum",
+    "performers": [],
+    "prices": [
+      {
+        "name": "全席指定",
+        "price": "11000円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "チャイコフスキー・バレエ劇場 白鳥の湖",
+    "url": "https://www.concertsquare.jp/blog/2026/202606124247646.html",
+    "date": "2026年12月28日",
+    "day_week": "月",
+    "start_time": "17:00",
+    "venue": "秋田県|あきた芸術劇場ミルハス 大ホール",
+    "official": false,
+    "sub_title": "",
+    "prefecture": "秋田県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/3234",
+    "public_url": "https://akiat.jp/events/13520",
+    "performers": [],
+    "prices": [
+      {
+        "name": "S席",
+        "price": "11000円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "法政⼤学⼯学部マンドリンクラブ 第63回定期演奏会",
+    "url": "https://teket.jp/5018/78603",
+    "date": "2026年12月28日",
+    "day_week": "月",
+    "start_time": "17:00",
+    "venue": "東京都|小金井 宮地楽器ホール 大ホール"
+  },
+  {
+    "title": "慶應義塾大学ウインドアンサンブル",
+    "url": "https://www.concertsquare.jp/blog/2026/202611028919704.html",
+    "date": "2026年12月28日",
+    "day_week": "月",
+    "start_time": "17:30",
+    "venue": "東京都|めぐろパーシモンホール 大ホール",
+    "official": true,
+    "sub_title": "第96回定期演奏会",
+    "prefecture": "東京都",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/714",
+    "public_url": "https://keiowind.com/concert/",
+    "performers": [],
+    "prices": [],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "埼玉大学吹奏楽部 第61回定期演奏会",
+    "url": "https://www.concertsquare.jp/blog/2026/202612033217423.html",
+    "date": "2026年12月28日",
+    "day_week": "月",
+    "start_time": "18:00",
+    "venue": "埼玉県|埼玉会館 大ホール",
+    "official": true,
+    "sub_title": "",
+    "prefecture": "埼玉県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/512",
+    "public_url": "https://saitama-university-wind-orchestra.jimdosite.com/%E6%BC%94%E5%A5%8F%E4%BC%9A%E6%83%85%E5%A0%B1/",
+    "performers": [],
+    "prices": [
+      {
+        "name": "入場料",
+        "price": "500円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "近畿大学文化会交響楽団　第62回定期演奏会",
+    "url": "https://teket.jp/17928/73148",
+    "date": "2026年12月28日",
+    "day_week": "月",
+    "start_time": "18:00",
+    "venue": "大阪府|東大阪市文化創造館 大ホール"
+  },
+  {
+    "title": "北村陽 チェロコンサート",
+    "url": "https://www.concertsquare.jp/blog/2026/202610228575322.html",
+    "date": "2026年12月28日",
+    "day_week": "月",
+    "start_time": "18:00",
+    "venue": "東京都|東京都庭園美術館 本館大広間",
+    "official": false,
+    "sub_title": "〈旧朝香宮邸 東京都庭園美術館コンサート2026 第2回〉",
+    "prefecture": "東京都",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/5796",
+    "public_url": "https://www.teien-art-museum.ne.jp/event/concert_2026_1228/",
+    "performers": [],
+    "prices": [
+      {
+        "name": "全席自由",
+        "price": "5500円"
+      }
+    ],
     "description": null,
     "program_hint": null
   }
