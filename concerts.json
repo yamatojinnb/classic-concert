@@ -1,27 +1,5 @@
 [
   {
-    "title": "クロマチックハーモニカ 南里沙 あけましておめでとうコンサート",
-    "url": "https://www.concertsquare.jp/blog/2027/2026113061975.html",
-    "date": "2027年01月03日",
-    "day_week": "日",
-    "start_time": "13:30",
-    "venue": "兵庫県|兵庫県立芸術文化センター 神戸女学院小ホール",
-    "official": true,
-    "sub_title": "〜ハーモニカ誕生200周年〜 新しい年のはじまりを、ハーモニカの音色とともに",
-    "prefecture": "兵庫県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/168",
-    "public_url": "https://minamirisa.com",
-    "performers": [],
-    "prices": [
-      {
-        "name": "自由席",
-        "price": "3000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
     "title": "東京大学フォイヤーヴェルク管弦楽団 第56回定期演奏会",
     "url": "https://www.concertsquare.jp/blog/2027/202612297490345.html",
     "date": "2027年01月08日",
@@ -94,171 +72,6 @@
     "prefecture": "東京都",
     "hall_url": "https://www.concertsquare.jp/hall/detail/704",
     "public_url": "https://www.hino-kaikan.jp/event/84357/",
-    "performers": [],
-    "prices": [],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "東京フィルハーモニー交響楽団 第九&運命",
-    "url": "https://www.concertsquare.jp/blog/2026/202606306163534.html",
-    "date": "2026年12月30日",
-    "day_week": "水",
-    "start_time": "13:00",
-    "venue": "東京都|東京オペラシティ コンサートホール：タケミツ メモリアル",
-    "official": false,
-    "sub_title": "Presented by 楽天カード 令和元年特別「第九」演奏会",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/862",
-    "public_url": "https://www.tpo.or.jp/concert/20191219-01.php",
-    "performers": [],
-    "prices": [
-      {
-        "name": "S席",
-        "price": "11000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "「ドラゴンクエスト」ウインドオーケストラコンサート",
-    "url": "https://www.concertsquare.jp/blog/2026/202608277169928.html",
-    "date": "2026年12月30日",
-    "day_week": "水",
-    "start_time": "13:00",
-    "venue": "東京都|東京国際フォーラム ホールC",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/4349",
-    "public_url": "https://www.kyodotokyo.com/dqwo/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席指定（1公演）",
-        "price": "6000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "クァルテット・オチェーアノ 第17回演奏会",
-    "url": "https://www.concertsquare.jp/blog/2026/202609288066492.html",
-    "date": "2026年12月30日",
-    "day_week": "水",
-    "start_time": "14:00",
-    "venue": "東京都|日本ホーリネス教団東京中央教会",
-    "official": true,
-    "sub_title": "ボヘミアの弦楽四重奏　ー　ドヴォルザーク、その原点へ",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/884",
-    "public_url": "https://teket.jp/6135/77851",
-    "performers": [],
-    "prices": [],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "石田組 年末感謝祭2026",
-    "url": "https://www.concertsquare.jp/blog/2026/202608298896636.html",
-    "date": "2026年12月30日",
-    "day_week": "水",
-    "start_time": "14:00",
-    "venue": "神奈川県|横浜みなとみらいホール",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "神奈川県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/242",
-    "public_url": "https://yokohama-minatomiraihall.jp/concert/archive/recommend/2026/12/4724.html",
-    "performers": [],
-    "prices": [
-      {
-        "name": "S席",
-        "price": "6500円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "「ドラゴンクエスト」ウインドオーケストラコンサート",
-    "url": "https://www.concertsquare.jp/blog/2026/202608279607892.html",
-    "date": "2026年12月30日",
-    "day_week": "水",
-    "start_time": "16:30",
-    "venue": "東京都|東京国際フォーラム ホールC",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/4349",
-    "public_url": "https://www.kyodotokyo.com/dqwo/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席指定（1公演）",
-        "price": "6000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "大阪フィルハーモニー交響楽団 第9シンフォニーの夕べ",
-    "url": "https://www.concertsquare.jp/blog/2026/202607181223020.html",
-    "date": "2026年12月30日",
-    "day_week": "水",
-    "start_time": "17:00",
-    "venue": "大阪府|フェスティバルホール",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "大阪府",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/427",
-    "public_url": "https://www.osaka-phil.com/events/event/2956/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "A席",
-        "price": "7000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "El Cielo 2020 情熱的挑発",
-    "url": "https://www.concertsquare.jp/blog/2026/202608201850778.html",
-    "date": "2026年12月30日",
-    "day_week": "水",
-    "start_time": "17:30",
-    "venue": "東京都|南青山マンダラ",
-    "official": false,
-    "sub_title": "年末特別公演 2026",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/1779",
-    "public_url": "https://mandala.gr.jp/aoyama/schedule/20261230/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "一般",
-        "price": "5000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "【配信コンサート】北欧への便り / 古川葵(vn)、西川ひかり(pf)",
-    "url": "https://www.concertsquare.jp/blog/2026/202611053820894.html",
-    "date": "2026年12月30日",
-    "day_week": "水",
-    "start_time": "18:00",
-    "venue": "京都府|オンライン",
-    "official": true,
-    "sub_title": "Letter to Northern Europe",
-    "prefecture": "京都府",
-    "public_url": "https://vn-aoi.com/#Letter-to-Northern-Europe",
     "performers": [],
     "prices": [],
     "description": null,
@@ -892,6 +705,28 @@
       {
         "name": "サロンコンサート＆ランチ",
         "price": "9500円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "クロマチックハーモニカ 南里沙 あけましておめでとうコンサート",
+    "url": "https://www.concertsquare.jp/blog/2027/2026113061975.html",
+    "date": "2027年01月03日",
+    "day_week": "日",
+    "start_time": "13:30",
+    "venue": "兵庫県|兵庫県立芸術文化センター 神戸女学院小ホール",
+    "official": true,
+    "sub_title": "〜ハーモニカ誕生200周年〜 新しい年のはじまりを、ハーモニカの音色とともに",
+    "prefecture": "兵庫県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/168",
+    "public_url": "https://minamirisa.com",
+    "performers": [],
+    "prices": [
+      {
+        "name": "自由席",
+        "price": "3000円"
       }
     ],
     "description": null,
@@ -4365,6 +4200,28 @@
     "program_hint": null
   },
   {
+    "title": "奥井紫麻 ピアノ・リサイタル",
+    "url": "https://www.concertsquare.jp/blog/2027/202612309092251.html",
+    "date": "2027年01月09日",
+    "day_week": "土",
+    "start_time": "14:00",
+    "venue": "茨城県|佐川文庫",
+    "official": false,
+    "sub_title": "",
+    "prefecture": "茨城県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/4302",
+    "public_url": "https://www.sagawabunko.com/doc/event.html#P20270109",
+    "performers": [],
+    "prices": [
+      {
+        "name": "全席指定",
+        "price": "4000円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
     "title": "夢みる春プロ2027　新春ファミリーコンサート",
     "url": "https://www.concertsquare.jp/blog/2027/20261123884185.html",
     "date": "2027年01月09日",
@@ -5628,20 +5485,7 @@
     "day_week": "日",
     "start_time": "13:30",
     "venue": "神奈川県|ミューザ川崎シンフォニーホール",
-    "official": false,
-    "sub_title": "都民交響楽団 2026年特別演奏会",
-    "prefecture": "神奈川県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/231",
-    "public_url": "https://www.enjoytokyo.jp/event/2092408/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "S席",
-        "price": "2500円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202612078061465.html"
   },
   {
     "title": "ウィーン・フォルクスオーパー交響楽団 ニューイヤー・コンサート2027",
@@ -5650,20 +5494,7 @@
     "day_week": "日",
     "start_time": "13:30",
     "venue": "愛知県|愛知県芸術劇場 コンサートホール",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "愛知県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/12",
-    "public_url": "https://www.tokai-tv.com/events/scc2026_newyear/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "S席",
-        "price": "14000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202603207547326.html"
   },
   {
     "title": "2027 ズーラシアンブラス ニューイヤーコンサート 笑門来福",
@@ -5672,20 +5503,7 @@
     "day_week": "日",
     "start_time": "13:30",
     "venue": "京都府|京都市呉竹文化センター",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "京都府",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/2508",
-    "public_url": "https://www.superkids.co.jp/z-brass/concert/2701ZNY/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席指定（大人）",
-        "price": "4000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202608236052748.html"
   },
   {
     "title": "ニューイヤーコンサート2027 トマーシュ・ネトピル(指揮) プラハ交響楽団 金子三勇士(ピアノ)",
@@ -5694,20 +5512,7 @@
     "day_week": "日",
     "start_time": "13:30",
     "venue": "福井県|ハーモニーホールふくい",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "福井県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/2209",
-    "public_url": "https://www.hhf.jp/concert/concert/archives/3278",
-    "performers": [],
-    "prices": [
-      {
-        "name": "S席",
-        "price": "12000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202609296837890.html"
   },
   {
     "title": "仙台メサイアを歌う会",
@@ -5716,20 +5521,7 @@
     "day_week": "日",
     "start_time": "13:30",
     "venue": "宮城県|日立システムズホール仙台 コンサートホール",
-    "official": false,
-    "sub_title": "第44回メサイア ニューイヤーコンサート",
-    "prefecture": "宮城県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/354",
-    "public_url": "https://activeit.jpn.org/events/event/%E4%BB%99%E5%8F%B0%E3%83%A1%E3%82%B5%E3%82%A4%E3%82%A2%E3%82%92%E6%AD%8C%E3%81%86%E4%BC%9A/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "自由席",
-        "price": "3000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202609302376060.html"
   },
   {
     "title": "フィエスタ・ウィンドシンフォニー第13回定期演奏会",
@@ -5746,20 +5538,7 @@
     "day_week": "日",
     "start_time": "13:30",
     "venue": "岡山県|ルネスホール",
-    "official": false,
-    "sub_title": "〈ルネスクラシックシリーズVol.11/第28回 CONCERTO LIRICO〉",
-    "prefecture": "岡山県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/398",
-    "public_url": "https://ldesign-reform.com/2026/10/31/okayama-renes-classic-vol11-concerto-lirico-yamada-kosaku-2026/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "入場料",
-        "price": "1500円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202612247478963.html"
   },
   {
     "title": "八ヶ岳カラマツ・チェンバロコンサート",
@@ -5768,20 +5547,7 @@
     "day_week": "日",
     "start_time": "13:45",
     "venue": "長野県|八ヶ岳高原音楽堂",
-    "official": true,
-    "sub_title": "",
-    "prefecture": "長野県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/369",
-    "public_url": "https://www.yatsugatake.co.jp/ongakudo/concert/9976",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席自由（大人）",
-        "price": "1800円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202608157662899.html"
   },
   {
     "title": "クロマチックハーモニカ 南里沙 あけましておめでとうプチプチコンサート",
@@ -5790,20 +5556,7 @@
     "day_week": "日",
     "start_time": "13:45",
     "venue": "東京都|PIANO STUDIO NOAH 田園調布",
-    "official": true,
-    "sub_title": "〜ハーモニカ誕生200周年〜 新しい年のはじまりを、ハーモニカの音色とともに",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/1569",
-    "public_url": "https://minamirisa.com",
-    "performers": [],
-    "prices": [
-      {
-        "name": "自由席",
-        "price": "3000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202611307862422.html"
   },
   {
     "title": "日本オペラ協会 天守物語",
@@ -5812,20 +5565,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "東京都|昭和女子大学 人見記念講堂",
-    "official": true,
-    "sub_title": "愛したその瞬間、境界は静かに崩れ始めた",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/798",
-    "public_url": "https://www.jof.or.jp/performance/tenshu_monogatari",
-    "performers": [],
-    "prices": [
-      {
-        "name": "S",
-        "price": "18000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202606095849521.html"
   },
   {
     "title": "アンサンブル・オルカ",
@@ -5834,15 +5574,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "愛知県|Halle Runde",
-    "official": true,
-    "sub_title": "第17回演奏会",
-    "prefecture": "愛知県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/3272",
-    "public_url": "http://tchai5oke.uijin.com",
-    "performers": [],
-    "prices": [],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202608218550208.html"
   },
   {
     "title": "東大フィル・グラデュエイト・オーケストラ",
@@ -5851,15 +5583,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "東京都|パルテノン多摩 大ホール",
-    "official": true,
-    "sub_title": "第26回定期演奏会",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/702",
-    "public_url": "https://www.tp-go.com/concert-1",
-    "performers": [],
-    "prices": [],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/20260823585828.html"
   },
   {
     "title": "高松亜衣 ヴァイオリン・リサイタル",
@@ -5868,20 +5592,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "愛知県|宗次ホール",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "愛知県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/18",
-    "public_url": "https://munetsuguhall.com/performance/general/entry-4444.html",
-    "performers": [],
-    "prices": [
-      {
-        "name": "プレミアム席",
-        "price": "6000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202608295620340.html"
   },
   {
     "title": "山縣由布夏&贄田美羽 ファゴット&コントラバスリサイタル",
@@ -5890,20 +5601,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "東京都|日暮里サニーホール コンサートサロン",
-    "official": true,
-    "sub_title": "新春🎍山縣由布夏(やまがたゆうな）&贄田美羽（にえだみう） 低音デュオの宴",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/882",
-    "public_url": "https://teket.jp/9041/77638",
-    "performers": [],
-    "prices": [
-      {
-        "name": "一般（全席自由）",
-        "price": "4500円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202609099298970.html"
   },
   {
     "title": "横浜南オーケストラ",
@@ -5912,15 +5610,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "神奈川県|横浜市磯子公会堂 講堂",
-    "official": true,
-    "sub_title": "第12回定期演奏会",
-    "prefecture": "神奈川県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/246",
-    "public_url": "https://www.facebook.com/share/17Et28q15Q/",
-    "performers": [],
-    "prices": [],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202610134311879.html"
   },
   {
     "title": "OTTAVA QUATTRO in NARITA",
@@ -5929,20 +5619,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "千葉県|YN サロンホール",
-    "official": true,
-    "sub_title": "音で描く自然の息吹、新しい年の始まりを祝う音の旅",
-    "prefecture": "千葉県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/4082",
-    "public_url": "https://yn-salon-hall.com/ottava-quattro/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席自由",
-        "price": "6000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202610188982046.html"
   },
   {
     "title": "宮田大＆福間洸太朗 デュオ・リサイタル",
@@ -5951,20 +5628,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "千葉県|スターツおおたかの森ホール",
-    "official": false,
-    "sub_title": "心躍る！至福のデュオ",
-    "prefecture": "千葉県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/1481",
-    "public_url": "https://starts-otakanomorihall.com/event/hall270110/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "プレミアムシート（1階前方3列）",
-        "price": "7000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202610246443367.html"
   },
   {
     "title": "オーケストラ・アンサンブル金沢 ラポールニューイヤーコンサート 2027",
@@ -5973,20 +5637,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "富山県|アイザック小杉文化ホール ラポール ひびきホール（大ホール）",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "富山県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/3833",
-    "public_url": "https://www.imizubunka.or.jp/info/event/event_584/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席指定（一般）",
-        "price": "4000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202610267845757.html"
   },
   {
     "title": "歌がある街つちうら ベルカントコンサート2027",
@@ -5995,15 +5646,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "茨城県|茨城県南生涯学習センター多目的ホール",
-    "official": true,
-    "sub_title": "人が人らしき生きるとき、歌が生まれ人は歌う",
-    "prefecture": "茨城県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/1286",
-    "public_url": "https://piacevoleitalia.wordpress.com/2026/10/29/歌がある街つちうら%E3%80%80ベルカントコンサート2027-令/",
-    "performers": [],
-    "prices": [],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/20261101838372.html"
   },
   {
     "title": "オオサカン ニューイヤーコンサート2027",
@@ -6012,20 +5655,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "大阪府|豊能町立ユーベルホール",
-    "official": true,
-    "sub_title": "花の香りと音の彩りに包まれて、心華やぐ新年のひとときを–",
-    "prefecture": "大阪府",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/2562",
-    "public_url": "https://www.osakan.jp/concert/newyear.html",
-    "performers": [],
-    "prices": [
-      {
-        "name": "一般",
-        "price": "4000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202611149232056.html"
   },
   {
     "title": "Anemone Coronaria 7th Concert",
@@ -6034,15 +5664,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "神奈川県|戸塚区民文化センター さくらプラザ ホール",
-    "official": true,
-    "sub_title": "あなたへのうた",
-    "prefecture": "神奈川県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/272",
-    "public_url": null,
-    "performers": [],
-    "prices": [],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202611196305271.html"
   },
   {
     "title": "一品持ち寄り音楽会 Vol.11",
@@ -6051,15 +5673,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "福岡県|春日市ふれあい文化センター サンホール",
-    "official": true,
-    "sub_title": "～沖縄音楽で作るおおきなわ～",
-    "prefecture": "福岡県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/5328",
-    "public_url": "https://www.kasuga-fureai.jp/event/42409/",
-    "performers": [],
-    "prices": [],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202612027121395.html"
   },
   {
     "title": "横浜国立大学管弦楽団OG・OBサロンコンサート",
@@ -6068,15 +5682,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "神奈川県|横浜市 長浜ホール",
-    "official": true,
-    "sub_title": "",
-    "prefecture": "神奈川県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/2102",
-    "public_url": "https://forms.gle/x7NTL6BkKPEPRcax9",
-    "performers": [],
-    "prices": [],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202612051951866.html"
   },
   {
     "title": "音楽堂開館25周年記念 リサイタルシリーズvol.9",
@@ -6085,20 +5691,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "石川県|石川県立音楽堂 コンサートホール",
-    "official": false,
-    "sub_title": "音楽堂開館25周年記念 リサイタルシリーズvol.9",
-    "prefecture": "石川県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/196",
-    "public_url": "https://ongakudo.jp/event/detail/detail-5131/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "S席（全席指定）",
-        "price": "5000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202612075157462.html"
   },
   {
     "title": "NUMAHIKO Concert Vol.3 ''Colors''",
@@ -6107,20 +5700,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "東京都|sonorium",
-    "official": true,
-    "sub_title": "公益社団法人日本演奏連盟／増山美知子奨励ニューアーティストシリーズ",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/641",
-    "public_url": "https://www.instagram.com/numa_hiko/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席自由（前売）",
-        "price": "3000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202612076844770.html"
   },
   {
     "title": "吹田市交響楽団 第100回記念演奏会",
@@ -6129,15 +5709,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "大阪府|吹田市文化会館メイシアター 大ホール",
-    "official": true,
-    "sub_title": "",
-    "prefecture": "大阪府",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/441",
-    "public_url": "https://www.suitaso.org/",
-    "performers": [],
-    "prices": [],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202612092980154.html"
   },
   {
     "title": "0歳からのわくわく音楽コンサート「ニューイヤー★パーティ」",
@@ -6146,20 +5718,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "神奈川県|横浜美術館レクチャーホール",
-    "official": false,
-    "sub_title": "新年を祝うニューイヤーコンサート",
-    "prefecture": "神奈川県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/258",
-    "public_url": "https://eplus.jp/sf/detail/4627930001",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席自由(大人)",
-        "price": "2700円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202612171633995.html"
   },
   {
     "title": "声楽アンサンブル Vox-Lux モーツァルト αとΩ",
@@ -6168,20 +5727,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "京都府|京都府立府民ホール アルティ",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "京都府",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/136",
-    "public_url": "https://www.alti.org/page/1795143700.html",
-    "performers": [],
-    "prices": [
-      {
-        "name": "自由席（一般）",
-        "price": "3800円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202612258573395.html"
   },
   {
     "title": "坂本望ピアノリサイタル",
@@ -6190,20 +5736,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "愛媛県|松山市民会館中ホール",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "愛媛県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/45",
-    "public_url": "https://ehime-now.com/events/dt-2027-01-10-2d38b9c524",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席自由",
-        "price": "2500円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202612283971191.html"
   },
   {
     "title": "日本フィルハーモニー交響楽団 第267回芸劇シリーズ",
@@ -6212,20 +5745,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "東京都|東京芸術劇場 コンサートホール",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/865",
-    "public_url": "https://japanphil.or.jp/concert/20270110/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "S席",
-        "price": "8500円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202605282428731.html"
   },
   {
     "title": "東京交響楽団 ニューイヤーコンサート2027",
@@ -6234,20 +5754,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "神奈川県|横浜みなとみらいホール 大ホール",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "神奈川県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/242",
-    "public_url": "https://tokyosymphony.jp/concert/61222",
-    "performers": [],
-    "prices": [
-      {
-        "name": "S席",
-        "price": "6500円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/20260616525380.html"
   },
   {
     "title": "ウィーン宮殿祝賀コンサート",
@@ -6256,20 +5763,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "大阪府|ザ･シンフォニーホール",
-    "official": false,
-    "sub_title": "～ウィンナー･ワルツ2027～",
-    "prefecture": "大阪府",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/421",
-    "public_url": "https://www.symphonyhall.jp/event/2024139044/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "A席",
-        "price": "6000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202607314527360.html"
   },
   {
     "title": "ハリウッド・フェスティバル・オーケストラ ニューイヤーコンサート！",
@@ -6278,20 +5772,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "東京都|東京オペラシティ コンサートホール",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/862",
-    "public_url": "https://sunrisetokyo.com/detail/35900/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "SS席",
-        "price": "14800円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202608174220418.html"
   },
   {
     "title": "スペシャル・ガラ・コンサート",
@@ -6300,20 +5781,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "東京都|日本製鉄紀尾井ホール",
-    "official": false,
-    "sub_title": "〈日本製鉄紀尾井ホール再開場記念〉",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/743",
-    "public_url": "https://nipponsteel-kioihall.jp/concert/20270110k1400/?date=2027-01-10&time=14:00",
-    "performers": [],
-    "prices": [
-      {
-        "name": "プラチナ席",
-        "price": "15000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202608178811820.html"
   },
   {
     "title": "王子ホール ニューイヤー・スペシャルコンサート ～MAROワールド Vol.58 by 篠崎“まろ”史紀＆MAROカンパニー",
@@ -6322,20 +5790,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "東京都|王子ホール",
-    "official": false,
-    "sub_title": "〈セレナード〉",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/735",
-    "public_url": "https://www.ojihall.jp/concert/lineup/2026/20270109-10.html",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席指定",
-        "price": "9500円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202608214264682.html"
   },
   {
     "title": "ウィーン・ヨハン・シュトラウス管弦楽団 ニューイヤーコンサート2027",
@@ -6344,20 +5799,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "大阪府|フェスティバルホール",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "大阪府",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/427",
-    "public_url": "https://www.festivalhall.jp/events/6916/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "S席（友の会優待価格）",
-        "price": "8500円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202609252847310.html"
   },
   {
     "title": "山縣美季",
@@ -6366,20 +5808,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "神奈川県|鎌倉芸術館 小ホール",
-    "official": false,
-    "sub_title": "ピアノ･リサイタル",
-    "prefecture": "神奈川県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/2153",
-    "public_url": "https://kamakura-kpac.jp/performance/21578",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席指定（一般）",
-        "price": "4500円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/20260930646018.html"
   },
   {
     "title": "セントラル愛知交響楽団 ニューイヤーオーケストラコンサート2027",
@@ -6388,20 +5817,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "愛知県|碧南市芸術文化ホール エメラルドホール",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "愛知県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/3905",
-    "public_url": "https://www.caso.jp/concert/#concert11354",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席指定（一般）",
-        "price": "3500円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202610142677264.html"
   },
   {
     "title": "神戸フィルハーモニックニューイヤーコンサート2027",
@@ -6410,20 +5826,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "兵庫県|神戸文化ホール 大ホール",
-    "official": false,
-    "sub_title": "有名なメロディーは実は･･･あのメロディーの正体を明かします!",
-    "prefecture": "兵庫県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/148",
-    "public_url": "https://www.kobe-bunka.jp/hall/schedule/event/music/21585/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席自由（一般・前売）",
-        "price": "3000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202611054583275.html"
   },
   {
     "title": "アヴォス・アンサンブルのドヴォルジャーク",
@@ -6432,20 +5835,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "鳥取県|米子市文化ホール",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "鳥取県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/2892",
-    "public_url": "https://eplus.jp/sf/detail/4611000001-P0030001P021001",
-    "performers": [],
-    "prices": [
-      {
-        "name": "前売",
-        "price": "5000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202611107558904.html"
   },
   {
     "title": "第244回サロンコンサート〜フルート・ピアノ〜ロマン派ドイツ作曲家と神話の精霊たち",
@@ -6454,20 +5844,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "大阪府|アマービレホール",
-    "official": false,
-    "sub_title": "第244回サロンコンサート〜フルート・ピアノ〜ロマン派ドイツ作曲家と神話の精霊たち",
-    "prefecture": "大阪府",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/2572",
-    "public_url": "https://amabile-phil.com/archives/concert/%e7%ac%ac242%e3%83%bb243%e3%83%bb244%e5%9b%9e%e3%82%b5%e3%83%ad%e3%83%b3%e3%82%b3%e3%83%b3%e3%82%b5%e3%83%bc%e3%83%88",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席自由席（一般）",
-        "price": "2000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202612071394411.html"
   },
   {
     "title": "大石莉帆クラリネットコンサート",
@@ -6476,20 +5853,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "静岡県|アクトシティ浜松 中ホール",
-    "official": false,
-    "sub_title": "大石莉帆クラリネットコンサート",
-    "prefecture": "静岡県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/553",
-    "public_url": "https://prtimes.jp/main/html/rd/p/000000011.000153262.html",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席自由（一般）",
-        "price": "3500円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202612073008808.html"
   },
   {
     "title": "「ベートーヴェンを学ぶ」キララホール音楽大使 レクチャー＆コンサート",
@@ -6498,20 +5862,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "東京都|S＆D秋川キララホール",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/789",
-    "public_url": "https://www.akigawa-kirarahall.jp/performance_detail/20270110.html",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席指定",
-        "price": "1000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202612073754497.html"
   },
   {
     "title": "猪居亜美(ギター) CLASSIC × ROCK",
@@ -6520,20 +5871,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "東京都|Hakuju Hall(ハクジュホール)",
-    "official": false,
-    "sub_title": "〈リッチー・ブラックモアの世界〉",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/893",
-    "public_url": "https://oazis.app/en/event/classic-rock-the-world-of-ritchie-blackmore",
-    "performers": [],
-    "prices": [
-      {
-        "name": "プレミアム席",
-        "price": "7000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202612076483962.html"
   },
   {
     "title": "五嶋みどり(ヴァイオリン)「コンチェルト・マチネ」",
@@ -6542,20 +5880,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "東京都|サントリーホール",
-    "official": false,
-    "sub_title": "〈開館40周年記念〉",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/676",
-    "public_url": "https://www.suntory.co.jp/suntoryhall/schedule/detail/20270110_M_2.html",
-    "performers": [],
-    "prices": [
-      {
-        "name": "S席",
-        "price": "15000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202612108574071.html"
   },
   {
     "title": "パリの屋根裏部屋",
@@ -6564,20 +5889,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "東京都|ノナカ・アンナホール",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/1623",
-    "public_url": "https://www.nonakamh.com/?pid=193607835",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席自由（一般）",
-        "price": "4000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202612202641876.html"
   },
   {
     "title": "かがわ・F・チェンバーオーケストラ2026",
@@ -6586,20 +5898,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "香川県|レクザムホール(香川県県民ホール)(小)",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "香川県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/2980",
-    "public_url": "https://kenminhall.com/visitors/ticket_detail/?id=11822",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席自由（一般）",
-        "price": "1500円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202612249697254.html"
   },
   {
     "title": "第38回 プラバ・ニューイヤーオペラコンサート",
@@ -6608,20 +5907,7 @@
     "day_week": "日",
     "start_time": "14:00",
     "venue": "島根県|さんびる文化センター プラバホール",
-    "official": false,
-    "sub_title": "〈プラバホール開館40周年記念事業〉",
-    "prefecture": "島根県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/549",
-    "public_url": "https://www.ploverhall.jp/event/archives/183",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席自由（一般・前売）",
-        "price": "2000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202612298368675.html"
   },
   {
     "title": "連弾＋αの愉しみ　奈良公演",
@@ -6630,20 +5916,7 @@
     "day_week": "日",
     "start_time": "14:30",
     "venue": "奈良県|アートホール ティンブレ",
-    "official": true,
-    "sub_title": "大谷祥子・谿 博子　デュオコンサート vol.2",
-    "prefecture": "奈良県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/3455",
-    "public_url": "https://x.gd/yCOo4",
-    "performers": [],
-    "prices": [
-      {
-        "name": "一般",
-        "price": "3000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202608114433578.html"
   },
   {
     "title": "カルペディエムフィルハーモニー  コレギウム・ムジクム",
@@ -6652,20 +5925,7 @@
     "day_week": "日",
     "start_time": "14:30",
     "venue": "神奈川県|横浜市青葉区民文化センター フィリアホール",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "神奈川県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/298",
-    "public_url": "https://www.carpediemphilharmony.com/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "通常チケット",
-        "price": "2000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202612074492175.html"
   },
   {
     "title": "Ensemble Pieris concert vol.1",
@@ -6682,20 +5942,7 @@
     "day_week": "日",
     "start_time": "14:30",
     "venue": "東京都|サロン・テッセラ",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/639",
-    "public_url": "https://salon-tessera.com/files/salonTESSERA_20270110.pdf",
-    "performers": [],
-    "prices": [
-      {
-        "name": "1 Ticket",
-        "price": "7000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202612079562274.html"
   },
   {
     "title": "はじめてのクラシックコンサート〜冬〜",
@@ -6712,15 +5959,7 @@
     "day_week": "日",
     "start_time": "15:00",
     "venue": "三重県|津市久居アルスプラザ ときの風ホール",
-    "official": true,
-    "sub_title": "～マ・メール・ロワからボレロへ～",
-    "prefecture": "三重県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/3436",
-    "public_url": "https://www.tsuhisai-ars.jp/event/44133/",
-    "performers": [],
-    "prices": [],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202610184200125.html"
   },
   {
     "title": "仙台フィルハーモニー管弦楽団  ニューイヤーコンサート2027",
@@ -6729,20 +5968,7 @@
     "day_week": "日",
     "start_time": "15:00",
     "venue": "福島県|ふくしん夢の音楽堂 (福島市音楽堂) 大ホール",
-    "official": false,
-    "sub_title": "特別演奏会「名曲コレクション」",
-    "prefecture": "福島県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/75",
-    "public_url": "https://www.sendaiphil.jp/ny2027/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "S席",
-        "price": "4500円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202605308072575.html"
   },
   {
     "title": "チャイコフスキー・バレエ劇場 白鳥の湖",
@@ -6751,20 +5977,7 @@
     "day_week": "日",
     "start_time": "15:00",
     "venue": "京都府|ロームシアター京都 メインホール",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "京都府",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/2498",
-    "public_url": "https://rohmtheatrekyoto.jp/event/152777/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "S席",
-        "price": "11000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202606138686654.html"
   },
   {
     "title": "NHK交響楽団 創立100年記念 N響ニューイヤーコンサート",
@@ -6773,20 +5986,7 @@
     "day_week": "日",
     "start_time": "15:00",
     "venue": "東京都|NHKホール",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/637",
-    "public_url": "https://www.nhkso.or.jp/concert/20270110_11.html?pdate=20270110",
-    "performers": [],
-    "prices": [
-      {
-        "name": "S席（一般）",
-        "price": "15000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202606182672607.html"
   },
   {
     "title": "ゴルトベルク変奏曲2027【大阪公演】",
@@ -6795,20 +5995,7 @@
     "day_week": "日",
     "start_time": "15:00",
     "venue": "大阪府|B-tech Japan Osaka",
-    "official": false,
-    "sub_title": "高橋望によるバッハの世界",
-    "prefecture": "大阪府",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/2546",
-    "public_url": "http://nozomutakahashi.fc2.net/blog-entry-1.html",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全自由席",
-        "price": "4500円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202607315564663.html"
   },
   {
     "title": "九州交響楽団 ニューイヤーコンサート2027(北九州)",
@@ -6817,20 +6004,7 @@
     "day_week": "日",
     "start_time": "15:00",
     "venue": "福岡県|J:COM北九州芸術劇場",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "福岡県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/63",
-    "public_url": "https://www.kyukyo.or.jp/cms/16269",
-    "performers": [],
-    "prices": [
-      {
-        "name": "S席",
-        "price": "4500円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202608175344478.html"
   },
   {
     "title": "清塚信也 Piano Trio ツアー 2026-2027",
@@ -6839,20 +6013,7 @@
     "day_week": "日",
     "start_time": "15:00",
     "venue": "宮城県|仙台銀行ホール イズミティ21",
-    "official": false,
-    "sub_title": "〈Harmony〉",
-    "prefecture": "宮城県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/1097",
-    "public_url": "https://kyodotokyo.com/harmony-tour/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席指定",
-        "price": "6800円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202609202746876.html"
   },
   {
     "title": "ニューイヤーコンサート2027",
@@ -6861,20 +6022,7 @@
     "day_week": "日",
     "start_time": "15:00",
     "venue": "京都府|文化パルク城陽 プラムホール",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "京都府",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/959",
-    "public_url": "http://www.bunkaparcjoyo.net/event_13.html",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席指定（一般）",
-        "price": "3500円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202610151971622.html"
   },
   {
     "title": "寺井尚子",
@@ -6883,20 +6031,7 @@
     "day_week": "日",
     "start_time": "15:00",
     "venue": "愛知県|リリオ･コンサートホール(知立)",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "愛知県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/2357",
-    "public_url": "https://lirio.jp/concert/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全指定席（リリオ友の会）",
-        "price": "6500円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202611123512876.html"
   },
   {
     "title": "オオサカ・シオン・ウインド・オーケストラ 新春コンサート 紅白吹奏楽合戦",
@@ -6905,15 +6040,7 @@
     "day_week": "日",
     "start_time": "15:00",
     "venue": "大阪府|住友生命いずみホール",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "大阪府",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/2563",
-    "public_url": "https://shion.jp/concert/20270110-2/",
-    "performers": [],
-    "prices": [],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202611215429291.html"
   },
   {
     "title": "詩楽劇「浮雲は天に濡れつつ～源氏物語より葵上～」",
@@ -6922,20 +6049,7 @@
     "day_week": "日",
     "start_time": "15:30",
     "venue": "東京都|東京国際フォーラム ホールD7",
-    "official": false,
-    "sub_title": "J-CULTURE FEST presents",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/4722",
-    "public_url": "https://genji-ukigumo.com",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席指定・一般",
-        "price": "11000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202611136132107.html"
   },
   {
     "title": "CHILL CLASSIC CONCERT - Best Memories 1980-2020 -",
@@ -6944,20 +6058,7 @@
     "day_week": "日",
     "start_time": "15:30",
     "venue": "長崎県|長崎スタジアムシティ HAPPINESS ARENA",
-    "official": false,
-    "sub_title": "〈寝そべって聴くオーケストラ〉",
-    "prefecture": "長崎県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/6301",
-    "public_url": "https://www.nagasakistadiumcity.com/event/55738/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "SS席（ハンモック）",
-        "price": "12800円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202610075267616.html"
   },
   {
     "title": "東海木管五重奏「団」第6回演奏会",
@@ -6974,20 +6075,7 @@
     "day_week": "日",
     "start_time": "16:00",
     "venue": "神奈川県|川崎市総合福祉センター エポックなかはら ホール",
-    "official": false,
-    "sub_title": "笑いと涙のスペシャル90分！",
-    "prefecture": "神奈川県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/304",
-    "public_url": "https://eplus.jp/sf/detail/4560090001",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席自由",
-        "price": "700円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202607103677200.html"
   },
   {
     "title": "YAMATO String Quartet【追加公演】",
@@ -6996,20 +6084,7 @@
     "day_week": "日",
     "start_time": "16:00",
     "venue": "兵庫県|神戸朝日ホール",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "兵庫県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/3847",
-    "public_url": "https://www.kobe-asahihall.jp/events/eid-2695/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席指定",
-        "price": "7000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202611138488249.html"
   },
   {
     "title": "秋田南高校吹奏楽部 ニューイヤーコンサート2027",
@@ -7018,20 +6093,7 @@
     "day_week": "日",
     "start_time": "16:00",
     "venue": "秋田県|あきた芸術劇場ミルハス 大ホール",
-    "official": true,
-    "sub_title": "",
-    "prefecture": "秋田県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/3234",
-    "public_url": "https://akiat.jp/events/14535/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "入場料",
-        "price": "800円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202611278562445.html"
   },
   {
     "title": "沢田蒼梧",
@@ -7040,20 +6102,7 @@
     "day_week": "日",
     "start_time": "16:00",
     "venue": "大阪府|豊中市立文化芸術センター 中ホール",
-    "official": false,
-    "sub_title": "ミニリサイタル",
-    "prefecture": "大阪府",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/468",
-    "public_url": "https://eplus.jp/sf/detail/4637780001-P0030001P021001?P1=0175",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席自由",
-        "price": "1000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202612089887482.html"
   },
   {
     "title": "なぎらゆみこにおつきあいくださいvol.9 ～クラリネット・チェロ・ピアノの魅力～",
@@ -7070,20 +6119,7 @@
     "day_week": "日",
     "start_time": "17:00",
     "venue": "東京都|SESION SUGINAMI",
-    "official": true,
-    "sub_title": "",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/687",
-    "public_url": "https://www.mahocast.com/ce/c/180",
-    "performers": [],
-    "prices": [
-      {
-        "name": "一般指定席",
-        "price": "15000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202611107932467.html"
   },
   {
     "title": "伊藤悠貴＆渡邊智道 デュオ・リサイタルVol.6",
@@ -7100,20 +6136,7 @@
     "day_week": "日",
     "start_time": "18:00",
     "venue": "福岡県|SAWARAPIA(ももち文化センター)大ホール",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "福岡県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/3012",
-    "public_url": "https://saiganak.com/event/finalfantasyx-25th-anniversary-piano-concert-announcement",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席指定",
-        "price": "7000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202611129165695.html"
   },
   {
     "title": "Alas〜南米フォルクローレの翼〜1stアルバム発売記念コンサート",
@@ -7122,20 +6145,16 @@
     "day_week": "日",
     "start_time": "18:30",
     "venue": "福岡県|ティエンポ・ホール",
-    "official": true,
-    "sub_title": "",
-    "prefecture": "福岡県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/11475",
-    "public_url": "https://tiempohall.tiempo.jp/ja/ev-270110.html",
-    "performers": [],
-    "prices": [
-      {
-        "name": "前売券",
-        "price": "3000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202612135781649.html"
+  },
+  {
+    "title": "木管五重奏団Stella New Year Concert",
+    "url": "https://www.concertsquare.jp/blog/2027/202612313364681.html",
+    "date": "2027年01月10日",
+    "day_week": "日",
+    "start_time": "18:30",
+    "venue": "岡山県|天神山文化プラザ ホール",
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202612313364681.html"
   },
   {
     "title": "牧瀬愛結ピアノリサイタル",
@@ -7144,20 +6163,7 @@
     "day_week": "日",
     "start_time": "19:00",
     "venue": "神奈川県|海老名市文化会館 小ホール",
-    "official": true,
-    "sub_title": "変容、そして光へ",
-    "prefecture": "神奈川県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/263",
-    "public_url": "https://www.ayumakise.com/blank-3",
-    "performers": [],
-    "prices": [
-      {
-        "name": "一般",
-        "price": "3000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202611049781386.html"
   },
   {
     "title": "CHILL CLASSIC CONCERT - Best Memories 1980-2020 -",
@@ -7166,20 +6172,7 @@
     "day_week": "日",
     "start_time": "19:00",
     "venue": "長崎県|長崎スタジアムシティ HAPPINESS ARENA",
-    "official": false,
-    "sub_title": "〈寝そべって聴くオーケストラ〉",
-    "prefecture": "長崎県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/6301",
-    "public_url": "https://www.nagasakistadiumcity.com/event/55738/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "SS席（ハンモック）",
-        "price": "12800円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202610072498020.html"
   },
   {
     "title": "福岡　0歳からの・はじめてのオーケストラ～ニューイヤースペシャルコンサート〜",
@@ -7188,20 +6181,7 @@
     "day_week": "月",
     "start_time": "10:30",
     "venue": "福岡県|福岡市民ホール　2階　中ホール",
-    "official": false,
-    "sub_title": "福岡　0歳からの・はじめてのオーケストラ～ニューイヤースペシャルコンサート〜",
-    "prefecture": "福岡県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/4581",
-    "public_url": "https://www.zaikei.co.jp/releases/3751390/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全自由席（0歳～未就学児）",
-        "price": "1000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/20261207935536.html"
   },
   {
     "title": "第3回 ニューイヤーコンサートin周南",
@@ -7210,15 +6190,7 @@
     "day_week": "月",
     "start_time": "10:45",
     "venue": "山口県|スターピアくだまつ 大ホール",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "山口県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/3694",
-    "public_url": "https://concert.piano.or.jp/concerts/35945",
-    "performers": [],
-    "prices": [],
-    "description": null,
-    "program_hint": null
+    "detail_error": "502 Server Error: Bad Gateway for url: https://www.concertsquare.jp/blog/2027/202612085310929.html"
   },
   {
     "title": "ひまわりキッズファミリーコンサート",
@@ -7227,20 +6199,7 @@
     "day_week": "月",
     "start_time": "11:00",
     "venue": "愛知県|豊明市文化会館 小ホール",
-    "official": true,
-    "sub_title": "～みんなでたのしむフルートのねいろ～",
-    "prefecture": "愛知県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/2429",
-    "public_url": "https://www.toyoake-kaikan.jp/event/37255/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "おとな（中学生以上）",
-        "price": "1500円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
+    "detail_error": "HTTPSConnectionPool(host='www.concertsquare.jp', port=443): Read timed out. (read timeout=20)"
   },
   {
     "title": "CHILL CLASSIC CONCERT - Best Memories 1980-2020 -",
@@ -7331,6 +6290,28 @@
     "program_hint": null
   },
   {
+    "title": "il cielo new year concert『BRINDIAMO!!』",
+    "url": "https://www.concertsquare.jp/blog/2027/20261201429668.html",
+    "date": "2027年01月11日",
+    "day_week": "月",
+    "start_time": "13:00",
+    "venue": "東京都|Studio Y's",
+    "official": true,
+    "sub_title": "",
+    "prefecture": "東京都",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/3934",
+    "public_url": "https://ilcieloinfo.wixsite.com/official/concert/il-cielo-new-year-concert%E3%80%8Ebrindiamo%E3%80%8F",
+    "performers": [],
+    "prices": [
+      {
+        "name": "全席自由（前売・大人）",
+        "price": "3500円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
     "title": "ウィーン宮殿祝賀コンサート",
     "url": "https://www.concertsquare.jp/blog/2027/202607317313530.html",
     "date": "2027年01月11日",
@@ -7351,14 +6332,6 @@
     ],
     "description": null,
     "program_hint": null
-  },
-  {
-    "title": "il cielo new year concert『BRINDIAMO!!』",
-    "url": "https://teket.jp/15718/81657",
-    "date": "2027年01月11日",
-    "day_week": "月",
-    "start_time": "13:00",
-    "venue": "東京都|スタヂオワイズ"
   },
   {
     "title": "髙木凜々子・島田隼・中島結里愛スペシャルチャリティーコンサート",
@@ -7514,6 +6487,23 @@
         "price": "3000円"
       }
     ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "ピアノサークルP 公開演奏会 vol.16",
+    "url": "https://www.concertsquare.jp/blog/2027/202612306441780.html",
+    "date": "2027年01月11日",
+    "day_week": "月",
+    "start_time": "13:45",
+    "venue": "神奈川県|都筑区民文化センター ボッシュホール ホール",
+    "official": true,
+    "sub_title": "",
+    "prefecture": "神奈川県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/4696",
+    "public_url": "https://piano-circle-p.com/concert/20270111_concert16/",
+    "performers": [],
+    "prices": [],
     "description": null,
     "program_hint": null
   },
@@ -7763,6 +6753,23 @@
     "prefecture": "埼玉県",
     "hall_url": "https://www.concertsquare.jp/hall/detail/1414",
     "public_url": "https://makuro11.com/dvorak-new-world-concert-2027/",
+    "performers": [],
+    "prices": [],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "サクソフォンとピアノのレゾナンス",
+    "url": "https://www.concertsquare.jp/blog/2027/202612301554774.html",
+    "date": "2027年01月11日",
+    "day_week": "月",
+    "start_time": "14:00",
+    "venue": "東京都|ノナカ・アンナホール",
+    "official": true,
+    "sub_title": "ブリランテとロマンスの作品",
+    "prefecture": "東京都",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/1623",
+    "public_url": "https://www.nonakamh.com/",
     "performers": [],
     "prices": [],
     "description": null,
@@ -8307,6 +7314,94 @@
       {
         "name": "一般",
         "price": "4000円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "2027 ズーラシアンブラス ニューイヤーコンサート 笑門来福",
+    "url": "https://www.concertsquare.jp/blog/2027/202608172586913.html",
+    "date": "2027年01月11日",
+    "day_week": "月",
+    "start_time": "14:30",
+    "venue": "大阪府|東大阪市文化創造館 ジャトーハーモニー小ホール",
+    "official": false,
+    "sub_title": "",
+    "prefecture": "大阪府",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/3183",
+    "public_url": "https://www.superkids.co.jp/z-brass/concert/2701ZNY/",
+    "performers": [],
+    "prices": [
+      {
+        "name": "全席指定（大人）",
+        "price": "4000円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "CHILL CLASSIC CONCERT - Best Memories 1980-2020 -",
+    "url": "https://www.concertsquare.jp/blog/2027/202610072689428.html",
+    "date": "2027年01月11日",
+    "day_week": "月",
+    "start_time": "14:30",
+    "venue": "長崎県|長崎スタジアムシティ HAPPINESS ARENA",
+    "official": false,
+    "sub_title": "〈寝そべって聴くオーケストラ〉",
+    "prefecture": "長崎県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/6301",
+    "public_url": "https://www.nagasakistadiumcity.com/event/55738/",
+    "performers": [],
+    "prices": [
+      {
+        "name": "SS席（ハンモック）",
+        "price": "12800円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "大阪フィルハーモニー交響楽団 ハッピーニューイヤーコンサート2027",
+    "url": "https://www.concertsquare.jp/blog/2027/202610151539926.html",
+    "date": "2027年01月11日",
+    "day_week": "月",
+    "start_time": "14:30",
+    "venue": "鳥取県|エースパック未来中心(倉吉未来中心)",
+    "official": false,
+    "sub_title": "",
+    "prefecture": "鳥取県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/4486",
+    "public_url": "https://tottori-caf.or.jp/action/m130/happynewyearcomcert2027/",
+    "performers": [],
+    "prices": [
+      {
+        "name": "SS席",
+        "price": "8000円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "マグナムトリオコンサート",
+    "url": "https://www.concertsquare.jp/blog/2027/202610234271779.html",
+    "date": "2027年01月11日",
+    "day_week": "月",
+    "start_time": "15:00",
+    "venue": "愛知県|豊明市文化会館 小ホール",
+    "official": true,
+    "sub_title": "",
+    "prefecture": "愛知県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/2429",
+    "public_url": "https://www.toyoake-kaikan.jp/event/37263/",
+    "performers": [],
+    "prices": [
+      {
+        "name": "全席指定（一般）",
+        "price": "3000円"
       }
     ],
     "description": null,
