@@ -78,138 +78,6 @@
     "program_hint": null
   },
   {
-    "title": "「ドラゴンクエスト」ウインドオーケストラコンサート",
-    "url": "https://www.concertsquare.jp/blog/2027/20260827838037.html",
-    "date": "2027年01月01日",
-    "day_week": "金",
-    "start_time": "13:00",
-    "venue": "東京都|東京国際フォーラム ホールC",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/4349",
-    "public_url": "https://www.asoview.com/entertainment/38dca000-02ac-4d0a-b315-52e756d446c1/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席指定（一般）",
-        "price": "6000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "群馬交響楽団 第37回高崎元旦コンサート",
-    "url": "https://www.concertsquare.jp/blog/2027/20260918207310.html",
-    "date": "2027年01月01日",
-    "day_week": "金",
-    "start_time": "13:30",
-    "venue": "群馬県|高崎芸術劇場 大劇場",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "群馬県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/1356",
-    "public_url": "https://www.gunkyo.com/concerts/3898/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "SS席（一般）",
-        "price": "5000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "ウィーン・フォルクスオーパー交響楽団 ニューイヤー・コンサート2027",
-    "url": "https://www.concertsquare.jp/blog/2027/202608277028530.html",
-    "date": "2027年01月01日",
-    "day_week": "金",
-    "start_time": "14:00",
-    "venue": "山梨県|東京エレクトロン韮崎文化ホール 大ホール",
-    "official": false,
-    "sub_title": "キユーピー スペシャル／開館40周年記念",
-    "prefecture": "山梨県",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/3696",
-    "public_url": "https://www.suntory.co.jp/suntoryhall/schedule/detail/20270101_M_2.html",
-    "performers": [],
-    "prices": [
-      {
-        "name": "S席",
-        "price": "16000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "キユーピー スペシャル サントリーホール ニューイヤー･コンサート 2027 ウィーン･フォルクスオーパー交響楽団",
-    "url": "https://www.concertsquare.jp/blog/2027/202609246405359.html",
-    "date": "2027年01月01日",
-    "day_week": "金",
-    "start_time": "14:00",
-    "venue": "東京都|サントリーホール 大ホール",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/676",
-    "public_url": "https://www.suntory.co.jp/suntoryhall/articles/detail/139886.html",
-    "performers": [],
-    "prices": [
-      {
-        "name": "S席",
-        "price": "16000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "ザ・シンフォニーホール ニューイヤー・コンサート2027",
-    "url": "https://www.concertsquare.jp/blog/2027/2026071897509.html",
-    "date": "2027年01月01日",
-    "day_week": "金",
-    "start_time": "15:00",
-    "venue": "大阪府|ザ・シンフォニーホール",
-    "official": false,
-    "sub_title": "〈Keitaro Harada Produce〉",
-    "prefecture": "大阪府",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/421",
-    "public_url": "https://www.symphonyhall.jp/event/?ym=2027-01",
-    "performers": [],
-    "prices": [
-      {
-        "name": "S",
-        "price": "11000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
-    "title": "「ドラゴンクエスト」ウインドオーケストラコンサート",
-    "url": "https://www.concertsquare.jp/blog/2027/202608272477038.html",
-    "date": "2027年01月01日",
-    "day_week": "金",
-    "start_time": "16:30",
-    "venue": "東京都|東京国際フォーラム ホールC",
-    "official": false,
-    "sub_title": "",
-    "prefecture": "東京都",
-    "hall_url": "https://www.concertsquare.jp/hall/detail/4349",
-    "public_url": "https://www.asoview.com/entertainment/38dca000-02ac-4d0a-b315-52e756d446c1/",
-    "performers": [],
-    "prices": [
-      {
-        "name": "全席指定（一般）",
-        "price": "6000円"
-      }
-    ],
-    "description": null,
-    "program_hint": null
-  },
-  {
     "title": "三重野奈緒(ピアノ)×木田雅子(ヴァイオリン)",
     "url": "https://www.concertsquare.jp/blog/2027/202612267484932.html",
     "date": "2027年01月02日",
@@ -6544,12 +6412,26 @@
     "program_hint": null
   },
   {
-    "title": "なぎらゆみこにおつきあいくださいvol.9 ～クラリネット・チェロ・ピアノの魅力～",
-    "url": "https://teket.jp/16078/78891",
+    "title": "コンサートシリーズ「なぎらゆみこにおつきあいください」vol.9",
+    "url": "https://www.concertsquare.jp/blog/2027/202701011784270.html",
     "date": "2027年01月10日",
     "day_week": "日",
     "start_time": "16:30",
-    "venue": "大阪府|島之内教会"
+    "venue": "大阪府|日本キリスト教団 島之内教会",
+    "official": false,
+    "sub_title": "〈クラリネット・チェロ・ピアノの魅力〉",
+    "prefecture": "大阪府",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/463",
+    "public_url": "https://mikovaklarinetclarinet.hatenablog.com/?a8=-_VYE_Q1r4oTMcVX5I9BPcPBPJDio1VyyI9cBDKy5yZ1r4VlL5V1A59dA4MBeB3vqyf5KOVHq_VYhs00000024633001&page=1737532386",
+    "performers": [],
+    "prices": [
+      {
+        "name": "一般",
+        "price": "2000円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
   },
   {
     "title": "BOL4 CONCERT TOUR「Red Square」in TOKYO",
@@ -8322,6 +8204,133 @@
       {
         "name": "一般",
         "price": "4000円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "東京ユヴェントス・フィルハーモニー 第31回定期演奏会",
+    "url": "https://www.concertsquare.jp/blog/2027/202610106972974.html",
+    "date": "2027年01月11日",
+    "day_week": "月",
+    "start_time": "16:00",
+    "venue": "神奈川県|ミューザ川崎シンフォニーホール 音楽ホール",
+    "official": true,
+    "sub_title": "歌劇『カルメン』全幕・オペラ演奏会形式",
+    "prefecture": "神奈川県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/231",
+    "public_url": "https://tokyojuventus.com",
+    "performers": [],
+    "prices": [
+      {
+        "name": "全席指定",
+        "price": "4000円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "札幌吹奏楽団 第53回定期演奏会",
+    "url": "https://www.concertsquare.jp/blog/2027/20261204250438.html",
+    "date": "2027年01月11日",
+    "day_week": "月",
+    "start_time": "16:00",
+    "venue": "北海道|カナモトホール（札幌市民ホール）大ホール",
+    "official": true,
+    "sub_title": "",
+    "prefecture": "北海道",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/108",
+    "public_url": "https://sassui-web.jimdosite.com/",
+    "performers": [],
+    "prices": [],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "芸術監督/指揮 西本智実×法村友井バレエ団 カール･オルフ作曲《カルミナ･ブラーナ》",
+    "url": "https://www.concertsquare.jp/blog/2027/202610152496810.html",
+    "date": "2027年01月11日",
+    "day_week": "月",
+    "start_time": "16:30",
+    "venue": "福岡県|福岡市民ホール 大ホール",
+    "official": false,
+    "sub_title": "～楽器群と魔術的な場面を伴って歌われる独唱と合唱のための世俗的カンタータ～(日本語字幕付)",
+    "prefecture": "福岡県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/4580",
+    "public_url": "https://www.iza.ne.jp/pressrelease/prtimes/TX6SH2YOI5OH3C674YRWGLZ2EA/",
+    "performers": [],
+    "prices": [
+      {
+        "name": "プレミアム席",
+        "price": "12000円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "たいことらくご",
+    "url": "https://www.concertsquare.jp/blog/2027/202611073833915.html",
+    "date": "2027年01月11日",
+    "day_week": "月",
+    "start_time": "17:00",
+    "venue": "東京都|亀戸文化センター（カメリアホール）",
+    "official": true,
+    "sub_title": "新春 和の響演",
+    "prefecture": "東京都",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/986",
+    "public_url": "https://yume-kukan.net/ShowDetails?ShowMasterId=2121",
+    "performers": [],
+    "prices": [
+      {
+        "name": "全席指定",
+        "price": "5000円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "ホセ・ジェイムズ presents フェイシング・イースト",
+    "url": "https://www.concertsquare.jp/blog/2027/202612193273415.html",
+    "date": "2027年01月11日",
+    "day_week": "月",
+    "start_time": "17:00",
+    "venue": "群馬県|高崎芸術劇場 スタジオシアター",
+    "official": false,
+    "sub_title": "ジョン・コルトレーンの音楽 with special guest ロン・ブレイク",
+    "prefecture": "群馬県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/1357",
+    "public_url": "https://www.takasaki-foundation.or.jp/theatre/concert_detail.php?key=2449",
+    "performers": [],
+    "prices": [
+      {
+        "name": "全席指定",
+        "price": "6800円"
+      }
+    ],
+    "description": null,
+    "program_hint": null
+  },
+  {
+    "title": "CHILL CLASSIC CONCERT - Best Memories 1980-2020 -",
+    "url": "https://www.concertsquare.jp/blog/2027/202610074759692.html",
+    "date": "2027年01月11日",
+    "day_week": "月",
+    "start_time": "18:00",
+    "venue": "長崎県|長崎スタジアムシティ HAPPINESS ARENA",
+    "official": false,
+    "sub_title": "〈寝そべって聴くオーケストラ〉",
+    "prefecture": "長崎県",
+    "hall_url": "https://www.concertsquare.jp/hall/detail/6301",
+    "public_url": "https://www.nagasakistadiumcity.com/event/55738/",
+    "performers": [],
+    "prices": [
+      {
+        "name": "SS席（ハンモック）",
+        "price": "12800円"
       }
     ],
     "description": null,
